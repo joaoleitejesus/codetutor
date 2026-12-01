@@ -3,17 +3,724 @@
     "id": "LOOP-001",
     "topic": "repeticao",
     "level": 1,
-    "type": "fill_blank",
-    "statement": "Complete a lacuna para exibir os números de 0 a 2. Responda só com o que vai no lugar de ___.",
+    "type": "multiple_choice",
+    "statement": "Observe o código abaixo. Quais valores são exibidos? Responda só com a letra da alternativa.",
     "code": [
-      "for i in range(___):",
+      "for i in range(2, 5):",
       "    print(i)"
     ],
-    "accepted_answers": ["3"],
-    "hints": [
-      "O limite final do range não é incluído na contagem.",
-      "Para gerar 0, 1 e 2, o limite final precisa ser o número seguinte ao 2."
+    "options": [
+      {
+        "id": "A",
+        "text": "2, 3 e 4"
+      },
+      {
+        "id": "B",
+        "text": "2, 3, 4 e 5"
+      },
+      {
+        "id": "C",
+        "text": "3, 4 e 5"
+      },
+      {
+        "id": "D",
+        "text": "0, 1, 2, 3 e 4"
+      }
     ],
-    "explanation": "range(3) gera 0, 1 e 2, porque o limite superior (3) não entra na contagem."
+    "correct_option": "A",
+    "hints": [
+      "Com dois números, o range tem um valor inicial e um valor final. Pergunte-se: o inicial entra na contagem? E o final?",
+      "O primeiro número é o primeiro valor gerado; o segundo é um limite que não é gerado. Liste os inteiros a partir do primeiro até chegar imediatamente antes do limite."
+    ],
+    "explanation": "range(2, 5) começa em 2 e para antes de 5, gerando 2, 3 e 4. O for repete o print para cada um desses valores. A alternativa B inclui o limite 5 por engano; a C começa um valor depois do início; a D confunde range(2, 5) com range(5)."
+  },
+  {
+    "id": "LOOP-002",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "contador = 1",
+      "while contador <= 3:",
+      "    contador = contador + 1",
+      "print(contador)"
+    ],
+    "accepted_answers": [
+      "4"
+    ],
+    "hints": [
+      "Acompanhe o valor de contador a cada volta e anote em que momento a condição do while deixa de ser verdadeira.",
+      "O print fica fora do laço, então só é executado depois que o while termina. Pense em qual valor contador já tinha recebido quando a condição ficou falsa."
+    ],
+    "explanation": "Voltas: contador = 1 (1 <= 3, verdadeiro) vira 2; 2 vira 3; 3 vira 4. Com contador = 4, a condição 4 <= 3 é falsa e o laço termina. Só então o print mostra 4. Ideia central: ao sair de um while, a variável de controle guarda o valor que tornou a condição falsa."
+  },
+  {
+    "id": "LOOP-003",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa faça uma contagem regressiva, exibindo 3, 2 e 1, e depois termine. Responda só com a expressão que substitui ___ (sem escrever 'n =').",
+    "code": [
+      "n = 3",
+      "while n > 0:",
+      "    print(n)",
+      "    n = ___"
+    ],
+    "accepted_answers": [
+      "n - 1",
+      "n-1",
+      "n -1",
+      "n- 1"
+    ],
+    "hints": [
+      "Para a condição n > 0 deixar de ser verdadeira algum dia, o valor de n precisa mudar a cada volta. Em que direção ele deve andar?",
+      "O novo valor de n deve ser calculado a partir do valor atual de n, andando na direção da contagem regressiva, de um em um."
+    ],
+    "explanation": "A atualização n = n - 1 faz n diminuir a cada volta: 3, 2, 1. Quando n chega a 0, a condição 0 > 0 é falsa e o laço termina. Sem uma atualização que aproxime n do fim, o valor ficaria sempre em 3 e o laço nunca pararia."
+  },
+  {
+    "id": "LOOP-004",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "short_answer",
+    "statement": "Quantas linhas esse programa exibe no total? Responda só com o número.",
+    "code": [
+      "for i in range(3):",
+      "    print('a')",
+      "print('b')"
+    ],
+    "accepted_answers": [
+      "4",
+      "quatro"
+    ],
+    "hints": [
+      "Veja quais linhas estão indentadas, ou seja, quais fazem parte do corpo do for.",
+      "O corpo do for se repete a cada volta; o que está fora dele é executado uma única vez, depois do laço. Conte separadamente cada grupo de linhas."
+    ],
+    "explanation": "O print('a') está dentro do for e roda 3 vezes (3 linhas). O print('b') não está indentado, está fora do laço, e roda uma só vez depois dele (1 linha). Total: 4 linhas. A indentação define o que se repete."
+  },
+  {
+    "id": "LOOP-005",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "multiple_choice",
+    "statement": "Em qual das situações abaixo o while é a escolha mais natural, por não sabermos de antemão quantas repetições serão necessárias? Responda só com a letra da alternativa.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exibir os números de 1 a 10."
+      },
+      {
+        "id": "B",
+        "text": "Pedir uma senha repetidamente até que o usuário digite a senha correta."
+      },
+      {
+        "id": "C",
+        "text": "Somar as 5 notas de um aluno."
+      },
+      {
+        "id": "D",
+        "text": "Exibir a tabuada do 7, de 7 x 1 até 7 x 10."
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Em cada alternativa, pergunte-se: eu sei, antes de começar, quantas vezes a repetição vai acontecer?",
+      "O while repete enquanto uma condição for verdadeira. Procure a situação em que o programa só para quando algo acontece, e não depois de um número fixo de voltas."
+    ],
+    "explanation": "Nas alternativas A, C e D a quantidade de repetições é conhecida desde o início (10, 5 e 10), o que combina com for e range. Na B, ninguém sabe quantas tentativas o usuário vai precisar: o programa repete enquanto a senha estiver errada, um uso típico do while."
+  },
+  {
+    "id": "LOOP-006",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "cont = 0",
+      "for n in range(1, 21):",
+      "    if n % 4 == 0:",
+      "        cont = cont + 1",
+      "print(cont)"
+    ],
+    "accepted_answers": [
+      "5"
+    ],
+    "hints": [
+      "Descubra primeiro quais valores de n tornam n % 4 == 0 verdadeiro. O que significa o resto da divisão ser 0?",
+      "Liste os múltiplos de 4 que aparecem entre o primeiro e o último valor gerado por range(1, 21). Cada um deles soma 1 em cont."
+    ],
+    "explanation": "n % 4 == 0 é verdadeiro quando n é múltiplo de 4. range(1, 21) gera de 1 a 20, então os múltiplos são 4, 8, 12, 16 e 20: cinco valores. Cada um soma 1 em cont, que termina valendo 5. Aqui cont é um contador condicional: só aumenta nas voltas em que o if é verdadeiro."
+  },
+  {
+    "id": "LOOP-007",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria exibir uma contagem regressiva de 10 até 1. O que realmente acontece ao executá-lo? Responda só com a letra da alternativa.",
+    "code": [
+      "x = 10",
+      "while x > 0:",
+      "    print(x)",
+      "    x = x + 1"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Exibe 10, 9, 8, ..., 1 e termina."
+      },
+      {
+        "id": "B",
+        "text": "Exibe 10 uma única vez e termina."
+      },
+      {
+        "id": "C",
+        "text": "Exibe 10, 11, 12, ... sem parar, pois a condição nunca se torna falsa."
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro de sintaxe, pois x é alterado dentro do while."
+      }
+    ],
+    "correct_option": "C",
+    "hints": [
+      "Observe como o valor de x muda a cada volta e compare essa mudança com o que a condição x > 0 precisa para deixar de ser verdadeira.",
+      "Para o laço parar, em algum momento x > 0 precisa virar falso. Pergunte-se se x = x + 1 aproxima ou afasta x dessa situação."
+    ],
+    "explanation": "O while repete enquanto x > 0 for verdadeiro. Como x começa em 10 e aumenta a cada volta, ele nunca deixa de ser positivo: o laço é infinito. A correção é trocar a atualização por x = x - 1. (Se isso acontecer no seu computador, Ctrl+C interrompe o programa.)"
+  },
+  {
+    "id": "LOOP-008",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa some todos os números inteiros de 1 até 10, incluindo o 10. Responda só com o número que substitui ___.",
+    "code": [
+      "soma = 0",
+      "for n in range(1, ___):",
+      "    soma = soma + n",
+      "print(soma)"
+    ],
+    "accepted_answers": [
+      "11"
+    ],
+    "hints": [
+      "Lembre o que acontece com o limite final do range: ele entra ou não na contagem?",
+      "Como o limite final não é gerado, o último valor de n será menor que ele. Pense em qual limite faz o 10 ser o último valor."
+    ],
+    "explanation": "range(1, 11) gera 1, 2, ..., 10, e soma termina valendo 55. Com range(1, 10), o 10 ficaria de fora e o resultado seria 45. O limite final do range nunca é incluído."
+  },
+  {
+    "id": "LOOP-009",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "n = 1",
+      "while n < 20:",
+      "    n = n * 2",
+      "print(n)"
+    ],
+    "accepted_answers": [
+      "32"
+    ],
+    "hints": [
+      "Anote o valor de n depois de cada volta, em uma tabela com as colunas: n antes, condição, n depois.",
+      "Continue as voltas até aparecer um valor de n que torne n < 20 falso. Lembre que o print só roda depois que o laço termina."
+    ],
+    "explanation": "n vale 1, 2, 4, 8, 16 e, como 16 < 20 ainda é verdadeiro, vira 32. Agora 32 < 20 é falso e o laço termina. O print mostra 32, e não 16: o valor que quebra a condição já foi atribuído a n antes de a condição ser testada de novo."
+  },
+  {
+    "id": "LOOP-010",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual é o último número exibido por esse programa? Responda só com o número.",
+    "code": [
+      "for i in range(2, 15, 4):",
+      "    print(i)"
+    ],
+    "accepted_answers": [
+      "14"
+    ],
+    "hints": [
+      "O terceiro valor do range é o passo: de quanto em quanto i aumenta a cada volta.",
+      "Comece em 2 e some o passo repetidamente. Pare antes de gerar um valor que atinja ou ultrapasse o limite 15."
+    ],
+    "explanation": "range(2, 15, 4) gera 2, 6, 10 e 14. O próximo seria 18, que ultrapassa o limite 15, então o laço termina. O último valor exibido é 14."
+  },
+  {
+    "id": "LOOP-011",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria imprimir a soma 1 + 2 + 3, ou seja, 6, mas imprime 3. Qual é o problema? Responda só com a letra da alternativa.",
+    "code": [
+      "for i in range(1, 4):",
+      "    soma = 0",
+      "    soma = soma + i",
+      "print(soma)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "O range(1, 4) deveria ser range(1, 5)."
+      },
+      {
+        "id": "B",
+        "text": "soma = 0 está dentro do laço, então o acumulador volta a zero a cada volta."
+      },
+      {
+        "id": "C",
+        "text": "O print deveria estar dentro do for."
+      },
+      {
+        "id": "D",
+        "text": "A expressão soma + i deveria ser escrita como i + soma."
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Acompanhe o valor de soma do começo ao fim do laço: o que acontece com ele no início de cada volta?",
+      "Um acumulador guarda o resultado parcial entre as voltas. Pergunte-se em que ponto do código ele deve receber seu valor inicial para que isso funcione."
+    ],
+    "explanation": "A cada volta, soma = 0 apaga o que foi acumulado. Volta 1: soma vira 1; volta 2: zera e vira 2; volta 3: zera e vira 3. Por isso o resultado é 3. A correção é inicializar soma = 0 antes do for. Trocar o range (A), mover o print (C) ou inverter a soma (D) não resolve a causa."
+  },
+  {
+    "id": "LOOP-012",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "total = 0",
+      "n = 1",
+      "while total < 10:",
+      "    total = total + n",
+      "    n = n + 1",
+      "print(n)"
+    ],
+    "accepted_answers": [
+      "5"
+    ],
+    "hints": [
+      "Monte uma tabela com duas colunas, total e n, e preencha uma linha a cada volta do laço.",
+      "Repare na ordem das duas instruções dentro do laço e em qual variável é impressa no final. Repita as voltas até total deixar de ser menor que 10."
+    ],
+    "explanation": "Volta 1: total = 1, n = 2. Volta 2: total = 3, n = 3. Volta 3: total = 6, n = 4. Volta 4: total = 10, n = 5. Agora 10 < 10 é falso e o laço termina. O programa imprime n, que vale 5 (e não 4, nem 10, que é o valor de total)."
+  },
+  {
+    "id": "LOOP-013",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual valor será impresso? Responda só com True ou False.",
+    "code": [
+      "achou = False",
+      "for n in range(1, 6):",
+      "    if n * n == 16:",
+      "        achou = True",
+      "    else:",
+      "        achou = False",
+      "print(achou)"
+    ],
+    "accepted_answers": [
+      "False"
+    ],
+    "hints": [
+      "Acompanhe o valor de achou volta por volta, inclusive nas voltas em que a condição do if é falsa.",
+      "Observe o que o else faz com achou e qual é o valor de n na última volta. O que acontece com o True atribuído antes?"
+    ],
+    "explanation": "Quando n = 4, 4 * 4 == 16 e achou vira True. Mas na volta seguinte (n = 5), 25 == 16 é falso e o else atribui False novamente. Como o print vem depois da última volta, o resultado é False. Para guardar que algo foi encontrado, o else deve ser removido: a variável só muda para True e nunca volta atrás."
+  },
+  {
+    "id": "LOOP-014",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O laço while abaixo imprime vários valores. Qual laço for imprime exatamente os mesmos valores, na mesma ordem? Responda só com a letra da alternativa.",
+    "code": [
+      "i = 10",
+      "while i < 30:",
+      "    print(i)",
+      "    i = i + 5"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "for i in range(10, 30, 5):"
+      },
+      {
+        "id": "B",
+        "text": "for i in range(10, 35, 5):"
+      },
+      {
+        "id": "C",
+        "text": "for i in range(5, 30, 5):"
+      },
+      {
+        "id": "D",
+        "text": "for i in range(10, 30):"
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Primeiro descubra quais valores o while imprime: de onde parte, de quanto em quanto avança e em que momento para.",
+      "Compare esses valores com o início, o limite e o passo de cada range, lembrando se o limite do range é ou não gerado."
+    ],
+    "explanation": "O while imprime 10, 15, 20 e 25; o 30 não é impresso porque 30 < 30 é falso. range(10, 30, 5) gera exatamente esses valores. A B inclui o 30; a C começa em 5; a D avança de 1 em 1. Início, limite e passo do range correspondem a valor inicial, condição de parada e atualização do while."
+  },
+  {
+    "id": "LOOP-015",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa exiba o primeiro número entre 1 e 49 que seja divisível por 5 e por 7 ao mesmo tempo (o programa deve imprimir 35). Responda só com a instrução que substitui ___.",
+    "code": [
+      "for n in range(1, 50):",
+      "    if n % 5 == 0 and n % 7 == 0:",
+      "        ___",
+      "print(n)"
+    ],
+    "accepted_answers": [
+      "break"
+    ],
+    "hints": [
+      "Sem nada na lacuna, o laço continuaria até o fim. Que tipo de instrução interrompe um laço antes da hora?",
+      "Quando o número procurado é encontrado, o laço deve ser encerrado imediatamente. Ao sair, a variável n mantém o último valor que recebeu."
+    ],
+    "explanation": "Com break, o laço termina assim que n = 35 satisfaz a condição, e n continua valendo 35 no print. Sem o break, o laço seguiria até o fim e o programa imprimiria 49, o último valor de n. Esse é o padrão 'procurar e parar'."
+  },
+  {
+    "id": "LOOP-016",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "total = 10",
+      "for i in range(4, 4):",
+      "    total = total + 1",
+      "print(total)"
+    ],
+    "accepted_answers": [
+      "10"
+    ],
+    "hints": [
+      "Descubra quais valores range(4, 4) gera: o valor inicial e o limite são iguais.",
+      "Se o range não gera nenhum valor, quantas vezes o corpo do laço é executado?"
+    ],
+    "explanation": "range(4, 4) não gera nenhum valor, porque começa em 4 e para antes de chegar a 4. O corpo do for nunca é executado, e total continua valendo 10 até o print."
+  },
+  {
+    "id": "LOOP-017",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa exiba 5, 4, 3, 2 e 1, nessa ordem. Responda só com o número que substitui ___.",
+    "code": [
+      "for i in range(5, 0, ___):",
+      "    print(i)"
+    ],
+    "accepted_answers": [
+      "-1"
+    ],
+    "hints": [
+      "O terceiro valor do range é o passo. Para a sequência diminuir, o passo precisa ter qual sinal?",
+      "A contagem anda de um em um, do maior para o menor. Pense também no motivo de o limite 0 não aparecer na saída."
+    ],
+    "explanation": "Com passo -1, o range conta para baixo: 5, 4, 3, 2, 1. O limite 0 não é gerado, pois o limite nunca entra na contagem, o que vale também quando o passo é negativo."
+  },
+  {
+    "id": "LOOP-018",
+    "topic": "repeticao",
+    "level": 1,
+    "type": "short_answer",
+    "statement": "Quantas vezes o programa abaixo exibe a letra x? Responda só com o número.",
+    "code": [
+      "i = 0",
+      "while i < 5:",
+      "    print('x')",
+      "    i = i + 2"
+    ],
+    "accepted_answers": [
+      "3",
+      "três"
+    ],
+    "hints": [
+      "Anote o valor de i no momento em que a condição é testada, a cada volta.",
+      "i começa em 0 e aumenta de 2 em 2. Continue anotando até a condição i < 5 se tornar falsa."
+    ],
+    "explanation": "A condição é testada com i = 0, 2 e 4, e nos três casos é verdadeira, então x é exibido 3 vezes. Depois, i vale 6, a condição 6 < 5 é falsa e o laço termina."
+  },
+  {
+    "id": "LOOP-019",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "produto = 1",
+      "for n in range(1, 5):",
+      "    produto = produto * n",
+      "print(produto)"
+    ],
+    "accepted_answers": [
+      "24"
+    ],
+    "hints": [
+      "Acompanhe produto a cada volta. Por que ele começa em 1? O que aconteceria se começasse em 0?",
+      "Descubra quais valores n assume em range(1, 5) e multiplique-os, um de cada vez, ao valor atual de produto."
+    ],
+    "explanation": "n assume 1, 2, 3 e 4, e produto vai de 1 para 1, 2, 6 e 24. O acumulador começa em 1, e não em 0, porque 1 é o elemento neutro da multiplicação; com 0, o resultado seria sempre 0."
+  },
+  {
+    "id": "LOOP-020",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa exiba 1, 2, 4 e 5, pulando apenas o número 3 e continuando o laço. Responda só com a instrução que substitui ___.",
+    "code": [
+      "for n in range(1, 6):",
+      "    if n == 3:",
+      "        ___",
+      "    print(n)"
+    ],
+    "accepted_answers": [
+      "continue"
+    ],
+    "hints": [
+      "Quando n vale 3, o programa deve pular o print daquela volta, mas sem parar o laço inteiro.",
+      "Existe uma instrução que encerra o laço (e que não serve aqui) e outra que apenas passa para a próxima volta. Qual delas é necessária?"
+    ],
+    "explanation": "continue interrompe apenas a volta atual e passa para a próxima, então o print do número 3 é pulado e o laço segue com 4 e 5. Com break, o laço terminaria no 3, exibindo só 1 e 2."
+  },
+  {
+    "id": "LOOP-021",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "O que acontece ao executar o programa abaixo? Responda só com a letra da alternativa.",
+    "code": [
+      "n = 5",
+      "while n != 0:",
+      "    n = n - 2"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Termina, com n valendo 0."
+      },
+      {
+        "id": "B",
+        "text": "Termina, com n valendo -1."
+      },
+      {
+        "id": "C",
+        "text": "Nunca termina, pois n passa de 1 para -1 sem nunca valer exatamente 0."
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro de sintaxe."
+      }
+    ],
+    "correct_option": "C",
+    "hints": [
+      "Anote os valores de n depois de cada volta e verifique, em cada um, a condição n != 0.",
+      "O laço só para quando n for exatamente 0. Veja se a sequência de valores de n passa por 0."
+    ],
+    "explanation": "n assume 5, 3, 1, -1, -3, ... Todos são ímpares, então nunca chega a 0, e n != 0 permanece verdadeiro: o laço é infinito. Usar n > 0 como condição resolveria o problema. Evite != quando a variável pode 'pular' o valor de parada."
+  },
+  {
+    "id": "LOOP-022",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual número será impresso pelo programa abaixo? Responda só com o número.",
+    "code": [
+      "pares = 0",
+      "impares = 0",
+      "for n in range(1, 10):",
+      "    if n % 2 == 0:",
+      "        pares = pares + 1",
+      "    else:",
+      "        impares = impares + 1",
+      "print(impares - pares)"
+    ],
+    "accepted_answers": [
+      "1"
+    ],
+    "hints": [
+      "Descubra quais valores n assume em range(1, 10) e, para cada um, em qual contador ele entra.",
+      "Conte quantos pares e quantos ímpares existem entre 1 e 9 (o 10 não é gerado) e só então faça a subtração do print."
+    ],
+    "explanation": "range(1, 10) gera de 1 a 9. Os pares são 2, 4, 6 e 8 (4 valores), e os ímpares são 1, 3, 5, 7 e 9 (5 valores). O print mostra 5 - 4 = 1."
+  },
+  {
+    "id": "LOOP-023",
+    "topic": "repeticao",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "total = 0",
+      "for i in range(10, 0, -3):",
+      "    total = total + i",
+      "print(total)"
+    ],
+    "accepted_answers": [
+      "22"
+    ],
+    "hints": [
+      "Com passo negativo, o range conta para baixo. Liste os valores de i, partindo de 10.",
+      "Continue subtraindo 3 até chegar a um valor que não seja maior que o limite 0. Depois, some os valores gerados."
+    ],
+    "explanation": "range(10, 0, -3) gera 10, 7, 4 e 1. O próximo valor seria -2, que já passou do limite 0. A soma é 10 + 7 + 4 + 1 = 22."
+  },
+  {
+    "id": "LOOP-024",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "soma = 0",
+      "for n in range(1, 20):",
+      "    if n % 2 == 0:",
+      "        continue",
+      "    if soma + n > 20:",
+      "        break",
+      "    soma = soma + n",
+      "print(soma)"
+    ],
+    "accepted_answers": [
+      "16"
+    ],
+    "hints": [
+      "O laço tem duas saídas diferentes: uma que apenas pula a volta (continue) e outra que encerra tudo (break). Identifique em que momento cada uma ocorre.",
+      "Percorra só os números ímpares, acumulando em soma, e teste, antes de somar, se somar o próximo ultrapassaria 20."
+    ],
+    "explanation": "Os pares são pulados pelo continue. Os ímpares são somados: 1 (soma 1), 3 (4), 5 (9) e 7 (16). Com n = 9, soma + n = 25 > 20, então o break encerra o laço antes de somar. O print mostra 16."
+  },
+  {
+    "id": "LOOP-025",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo nunca termina. Qual é a causa? Responda só com a letra da alternativa.",
+    "code": [
+      "n = 10",
+      "while n > 0:",
+      "    if n % 2 == 0:",
+      "        n = n - 1"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "n só é alterado quando é par; ao chegar em 9, nenhuma instrução muda n, e a condição continua verdadeira."
+      },
+      {
+        "id": "B",
+        "text": "A condição n % 2 == 0 nunca é verdadeira."
+      },
+      {
+        "id": "C",
+        "text": "Um while não pode conter um if."
+      },
+      {
+        "id": "D",
+        "text": "n deveria começar em um número ímpar."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Acompanhe os valores de n volta por volta e verifique, em cada uma, se alguma instrução altera n.",
+      "A atualização de n está dentro do if. Pergunte-se o que acontece quando a condição do if é falsa e a próxima volta começa com o mesmo n."
+    ],
+    "explanation": "n = 10 é par, então vira 9. Com n = 9, n % 2 == 0 é falso, e nada altera n. A condição n > 0 continua verdadeira para sempre. A atualização que leva o laço ao fim deve ocorrer em todas as voltas (fora do if) ou o if precisa ter um else que também modifique n."
+  },
+  {
+    "id": "LOOP-026",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "fill_blank",
+    "statement": "O programa deve somar os dígitos de 472 (resultado esperado: 13). Complete a lacuna com o operador que isola o último dígito de n. Responda só com o operador.",
+    "code": [
+      "n = 472",
+      "soma = 0",
+      "while n > 0:",
+      "    soma = soma + n ___ 10",
+      "    n = n // 10",
+      "print(soma)"
+    ],
+    "accepted_answers": [
+      "%"
+    ],
+    "hints": [
+      "Em cada volta, soma deve receber apenas o último dígito de n, e a linha seguinte descarta esse dígito com n // 10.",
+      "Se n // 10 descarta o último dígito, que outra operação com 10 deixaria justamente esse dígito?"
+    ],
+    "explanation": "n % 10 devolve o resto da divisão por 10, que é o último dígito (472 % 10 = 2). Depois, n // 10 remove esse dígito (47). O processo se repete: 2 + 7 + 4 = 13, e o laço termina quando n chega a 0."
+  },
+  {
+    "id": "LOOP-027",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "short_answer",
+    "statement": "Quantas vezes o corpo do laço abaixo é executado, ou seja, qual número será impresso? Responda só com o número.",
+    "code": [
+      "n = 100",
+      "voltas = 0",
+      "while n > 1:",
+      "    n = n // 2",
+      "    voltas = voltas + 1",
+      "print(voltas)"
+    ],
+    "accepted_answers": [
+      "6"
+    ],
+    "hints": [
+      "Anote o valor de n depois de cada volta e conte as voltas. Lembre que // descarta a parte decimal da divisão.",
+      "Continue até n deixar de ser maior que 1. O resultado de cada divisão é sempre um número inteiro."
+    ],
+    "explanation": "n vai de 100 para 50, 25, 12, 6, 3 e 1, o que dá 6 voltas. Quando n vale 1, a condição n > 1 é falsa. Note que 25 // 2 vale 12, e não 12.5."
+  },
+  {
+    "id": "LOOP-028",
+    "topic": "repeticao",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O corpo do while abaixo deve ser executado exatamente 3 vezes. Qual dos valores a seguir, atribuído a n antes do laço, produz esse resultado? Responda só com a letra da alternativa.",
+    "code": [
+      "i = 0",
+      "while i < n:",
+      "    i = i + 2"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      }
+    ],
+    "correct_option": "C",
+    "hints": [
+      "Para cada alternativa, simule o laço: anote i a cada teste da condição i < n e conte quantas vezes o corpo roda.",
+      "i sobe de 2 em 2: 0, 2, 4, ... Descubra quantos desses valores ficam abaixo de n."
+    ],
+    "explanation": "Com n = 5, i vale 0, 2 e 4 nos testes verdadeiros, 3 execuções. Com n = 3 e n = 4, só i = 0 e 2 passam (2 execuções). Com n = 7, passam 0, 2, 4 e 6 (4 execuções)."
   }
 ]

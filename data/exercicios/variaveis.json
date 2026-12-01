@@ -4,22 +4,677 @@
     "topic": "variaveis",
     "level": 1,
     "type": "multiple_choice",
-    "statement": "Qual é o valor da variável idade depois da execução do código?",
+    "statement": "Observe o código abaixo. Quais valores são exibidos, na ordem em que aparecem? Responda só com a letra da alternativa.",
     "code": [
-      "idade = 17",
-      "idade = idade + 1"
+      "preco = 10",
+      "print(preco)",
+      "preco = 15",
+      "print(preco)"
     ],
     "options": [
-      {"id": "a", "text": "17"},
-      {"id": "b", "text": "18"},
-      {"id": "c", "text": "171"},
-      {"id": "d", "text": "Dá erro"}
+      {
+        "id": "A",
+        "text": "10 e depois 15"
+      },
+      {
+        "id": "B",
+        "text": "15 e depois 15"
+      },
+      {
+        "id": "C",
+        "text": "10 e depois 25"
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro, pois preco já existia"
+      }
     ],
-    "correct_option": "b",
+    "correct_option": "A",
     "hints": [
-      "Observe a segunda linha: ela usa o valor que a variável já tinha.",
-      "O valor atual de idade é somado a 1 e guardado de novo em idade."
+      "O que acontece com o valor antigo de uma variável quando ela recebe um novo valor?",
+      "Repare na ordem das linhas: o primeiro print é executado antes ou depois da segunda atribuição?"
     ],
-    "explanation": "A primeira linha guarda 17 em idade. Na segunda, o valor atual (17) é somado a 1 e o resultado, 18, é guardado de novo em idade."
+    "explanation": "Uma variável guarda um único valor por vez. O primeiro print é executado quando preco vale 10. Depois, preco = 15 substitui o valor antigo, e o segundo print mostra 15. Reatribuir não gera erro nem soma os valores: o valor anterior simplesmente é descartado."
+  },
+  {
+    "id": "VAR-002",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "contagem = 5",
+      "contagem = contagem + 2",
+      "contagem = contagem + 2",
+      "print(contagem)"
+    ],
+    "accepted_answers": [
+      "9"
+    ],
+    "hints": [
+      "Em Python, o sinal = significa 'guarde o resultado na variável', e não 'é igual a'. Resolva primeiro o lado direito.",
+      "Cada linha usa o valor que contagem tem naquele momento e depois o substitui pelo resultado. A segunda atualização parte do resultado da primeira."
+    ],
+    "explanation": "Primeiro contagem vale 5. Na segunda linha, o lado direito é calculado com o valor atual (5 + 2 = 7) e o resultado vira o novo valor de contagem. Na terceira linha, 7 + 2 = 9. O print mostra 9."
+  },
+  {
+    "id": "VAR-003",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa imprima 18. Responda só com o nome da função que substitui ___.",
+    "code": [
+      "idade_texto = '17'",
+      "idade = ___(idade_texto)",
+      "print(idade + 1)"
+    ],
+    "accepted_answers": [
+      "int"
+    ],
+    "hints": [
+      "O operador + não soma um texto com um número. Repare no tipo de idade_texto: o valor está entre aspas.",
+      "Você precisa de uma função que receba um texto e devolva um número inteiro, para só então somar 1."
+    ],
+    "explanation": "idade_texto guarda a string '17'. Somar 1 a um texto causaria erro. Com int(idade_texto), o texto é convertido para o inteiro 17, e 17 + 1 resulta em 18."
+  },
+  {
+    "id": "VAR-004",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "short_answer",
+    "statement": "Qual valor será impresso? Responda exatamente como o valor aparece na tela.",
+    "code": [
+      "total = 8",
+      "partes = 2",
+      "print(total / partes)"
+    ],
+    "accepted_answers": [
+      "4.0"
+    ],
+    "hints": [
+      "Pense no tipo de resultado que o operador / produz em Python, mesmo quando a divisão é exata.",
+      "O resultado de / é sempre do tipo float. Lembre como o Python exibe um número float."
+    ],
+    "explanation": "O operador / sempre devolve um float, mesmo que a divisão seja exata. Por isso 8 / 2 resulta em 4.0, e não em 4."
+  },
+  {
+    "id": "VAR-005",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "multiple_choice",
+    "statement": "Qual das variáveis abaixo guarda um valor do tipo str? Responda só com a letra da alternativa.",
+    "code": [
+      "codigo = '2024'",
+      "ano = 2024",
+      "nota = 7.5",
+      "aprovado = True"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "codigo"
+      },
+      {
+        "id": "B",
+        "text": "ano"
+      },
+      {
+        "id": "C",
+        "text": "nota"
+      },
+      {
+        "id": "D",
+        "text": "aprovado"
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "O tipo de um valor depende da forma como ele é escrito no código. O que distingue um número de um texto?",
+      "Valores entre aspas são strings, mesmo quando parecem números. Examine cada atribuição procurando esse detalhe."
+    ],
+    "explanation": "'2024' está entre aspas, então é uma string, mesmo parecendo um número. 2024 é int, 7.5 é float e True é bool. Não é o conteúdo que define o tipo, e sim a forma como o valor é escrito."
+  },
+  {
+    "id": "VAR-006",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "x = 4",
+      "print(10 - 2 * (x - 1))"
+    ],
+    "accepted_answers": [
+      "4"
+    ],
+    "hints": [
+      "Antes de calcular, lembre a ordem em que o Python avalia uma expressão: parênteses, multiplicação e, por último, soma e subtração.",
+      "Substitua x pelo seu valor e comece pelo parêntese; depois faça a multiplicação e só no fim a subtração."
+    ],
+    "explanation": "Com x = 4: (x - 1) vale 3; 2 * 3 vale 6; 10 - 6 vale 4. Quem calcula da esquerda para a direita, ignorando a precedência, obtém (10 - 2) * 3 = 24, que está errado."
+  },
+  {
+    "id": "VAR-007",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "Observe o código abaixo. Qual será o resultado da expressão exibida? Responda só com a letra da alternativa.",
+    "code": [
+      "a = '4'",
+      "b = '5'",
+      "print(a + b)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "9"
+      },
+      {
+        "id": "B",
+        "text": "45"
+      },
+      {
+        "id": "C",
+        "text": "4 + 5"
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro"
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Observe como os valores foram escritos: estão entre aspas ou não?",
+      "Quando o operador + é utilizado entre dois textos, ele junta os conteúdos em vez de realizar uma soma matemática."
+    ],
+    "explanation": "As variáveis a e b guardam strings. O operador + entre duas strings realiza concatenação, juntando os textos. Por isso, o resultado é '45', e não 9."
+  },
+  {
+    "id": "VAR-008",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "a = 3",
+      "b = a",
+      "a = 10",
+      "print(b)"
+    ],
+    "accepted_answers": [
+      "3"
+    ],
+    "hints": [
+      "Observe a ordem das linhas: o que cada variável guarda no momento em que b = a é executado?",
+      "A atribuição b = a copia o valor que a tem naquele instante. Depois disso, mudar a também muda b?"
+    ],
+    "explanation": "Em b = a, o valor atual de a (3) é copiado para b. A linha seguinte muda a para 10, mas b continua com o 3 que recebeu. O print mostra 3. Uma atribuição não cria uma ligação permanente entre as variáveis."
+  },
+  {
+    "id": "VAR-009",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "fill_blank",
+    "statement": "Uma pessoa é aprovada quando tira nota 7 ou mais. Complete a lacuna para que a variável aprovado receba True para a nota abaixo. Responda só com o operador de comparação.",
+    "code": [
+      "nota = 7",
+      "aprovado = nota ___ 7",
+      "print(aprovado)"
+    ],
+    "accepted_answers": [
+      ">="
+    ],
+    "hints": [
+      "Observe o valor de nota e o limite da comparação: eles são iguais. O operador escolhido precisa tratar esse caso como verdadeiro?",
+      "Entre >, >=, < e <=, quais aceitam um valor igual ao limite? Depois, veja qual deles também aceita todas as notas maiores que 7."
+    ],
+    "explanation": "Com nota = 7, a comparação 7 > 7 é falsa, porque > exclui o limite. Já 7 >= 7 é verdadeira. Como a regra é 'nota 7 ou mais', o operador adequado é >=, que inclui o próprio 7."
+  },
+  {
+    "id": "VAR-010",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual valor será impresso? Responda só com o número.",
+    "code": [
+      "saldo = 100",
+      "saldo = saldo - 30",
+      "saldo = saldo * 2",
+      "saldo = saldo + 10",
+      "print(saldo)"
+    ],
+    "accepted_answers": [
+      "150"
+    ],
+    "hints": [
+      "Cada linha usa o valor que saldo tem naquele momento e o substitui pelo novo resultado.",
+      "Faça uma pequena tabela com o valor de saldo depois de cada linha. Cada linha parte do valor deixado pela anterior."
+    ],
+    "explanation": "saldo começa em 100. Depois da segunda linha, vale 70; na terceira, 70 * 2 = 140; na quarta, 140 + 10 = 150. A ordem importa: se a multiplicação viesse antes da subtração, o resultado seria outro."
+  },
+  {
+    "id": "VAR-011",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria imprimir a média das notas, 7.0, mas imprime 10.0. Qual é o problema? Responda só com a letra da alternativa.",
+    "code": [
+      "n1 = 6",
+      "n2 = 8",
+      "media = n1 + n2 / 2",
+      "print(media)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "A divisão é feita antes da soma, então apenas n2 é dividido por 2; faltam parênteses: (n1 + n2) / 2."
+      },
+      {
+        "id": "B",
+        "text": "As variáveis n1 e n2 deveriam ser float."
+      },
+      {
+        "id": "C",
+        "text": "O operador / não pode ser usado com números inteiros."
+      },
+      {
+        "id": "D",
+        "text": "O print deveria usar str(media)."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Calcule a expressão passo a passo, lembrando quais operadores o Python resolve primeiro.",
+      "Veja quais valores estão sendo divididos por 2 e compare com o que seria necessário para calcular uma média."
+    ],
+    "explanation": "Pela precedência, / é resolvido antes de +: 8 / 2 = 4.0 e depois 6 + 4.0 = 10.0. Para dividir a soma, é preciso usar parênteses: (n1 + n2) / 2 = 14 / 2 = 7.0. Os tipos das variáveis, o uso de / com inteiros e str() não são a causa."
+  },
+  {
+    "id": "VAR-012",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "a = 2",
+      "b = 3",
+      "a = a + b",
+      "b = a * b",
+      "a = b - a",
+      "print(a)"
+    ],
+    "accepted_answers": [
+      "10"
+    ],
+    "hints": [
+      "Faça uma tabela com as colunas a e b e atualize apenas uma variável por linha de código.",
+      "Cada atribuição usa os valores mais recentes de a e b, e não os valores iniciais. Releia a ordem das três linhas."
+    ],
+    "explanation": "Linha a = a + b: a = 5. Linha b = a * b: b = 5 * 3 = 15. Linha a = b - a: a = 15 - 5 = 10. O print mostra 10. O erro mais comum é usar os valores iniciais de a e b em vez dos atuais."
+  },
+  {
+    "id": "VAR-013",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria imprimir o dobro do preço, 15.6, mas imprime 14. Qual é o problema? Responda só com a letra da alternativa.",
+    "code": [
+      "preco = 7.8",
+      "dobro = int(preco) * 2",
+      "print(dobro)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "int(preco) descarta a parte decimal de 7.8 antes da multiplicação; bastava calcular preco * 2."
+      },
+      {
+        "id": "B",
+        "text": "O operador * não funciona com números float."
+      },
+      {
+        "id": "C",
+        "text": "preco deveria ser uma string."
+      },
+      {
+        "id": "D",
+        "text": "O print arredonda automaticamente o resultado."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Compare o valor de preco com o valor que chega à multiplicação depois de passar pela função int().",
+      "Pense no que int() faz com um número que tem parte decimal. Depois, veja se esse passo é necessário para obter 15.6."
+    ],
+    "explanation": "int(7.8) converte para o inteiro 7, descartando a parte decimal. Depois, 7 * 2 = 14. Como o objetivo é 7.8 * 2 = 15.6, a conversão não deve ocorrer antes da multiplicação. O operador * funciona normalmente com float, e o print não arredonda nada."
+  },
+  {
+    "id": "VAR-014",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual valor será impresso? Responda só com True ou False.",
+    "code": [
+      "saldo = 100",
+      "pagou = saldo >= 150",
+      "saldo = 200",
+      "print(pagou)"
+    ],
+    "accepted_answers": [
+      "False"
+    ],
+    "hints": [
+      "A expressão saldo >= 150 produz um valor bool. Esse valor é calculado no momento da atribuição ou sempre que pagou for usada?",
+      "Descubra qual era o valor de saldo na linha em que pagou foi criada. Mudar saldo depois altera o que pagou guarda?"
+    ],
+    "explanation": "Quando pagou = saldo >= 150 é executada, saldo vale 100, então a comparação resulta em False, e esse valor é guardado em pagou. A mudança posterior de saldo para 200 não refaz a comparação. O print mostra False."
+  },
+  {
+    "id": "VAR-015",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "fill_blank",
+    "statement": "O programa deve girar os valores para a esquerda: ao final, a vale 2, b vale 3 e c vale 1. Complete a lacuna para que isso aconteça. Responda só com o que substitui ___.",
+    "code": [
+      "a = 1",
+      "b = 2",
+      "c = 3",
+      "aux = a",
+      "a = b",
+      "b = c",
+      "c = ___",
+      "print(a, b, c)"
+    ],
+    "accepted_answers": [
+      "aux"
+    ],
+    "hints": [
+      "Na altura da última atribuição, o valor original de a já foi sobrescrito. Onde ele foi guardado antes disso?",
+      "Procure, entre as variáveis do programa, aquela que ainda guarda o valor que a tinha no início."
+    ],
+    "explanation": "aux guardou o valor original de a (1) antes de a ser sobrescrita. Depois, a recebe b (2) e b recebe c (3). Por fim, c = aux faz c receber o 1 original. Se a lacuna fosse a, c ficaria com 2, pois a já foi sobrescrita."
+  },
+  {
+    "id": "VAR-016",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "minutos = 135",
+      "horas = minutos // 60",
+      "resto = minutos % 60",
+      "print(resto)"
+    ],
+    "accepted_answers": [
+      "15"
+    ],
+    "hints": [
+      "O operador // faz a divisão inteira e o operador % devolve o resto da divisão. Descubra quantas vezes 60 cabe em 135.",
+      "Depois de retirar as horas completas, sobra uma quantidade de minutos. Repare qual variável o print exibe."
+    ],
+    "explanation": "135 // 60 vale 2 (horas completas) e 135 % 60 vale 15 (minutos que sobram). O print exibe resto, ou seja, 15."
+  },
+  {
+    "id": "VAR-017",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "multiple_choice",
+    "statement": "Observe o código abaixo. O que será impresso? Responda só com a letra da alternativa.",
+    "code": [
+      "resultado = 3 + 2.0",
+      "print(resultado)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "5.0"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro"
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Observe os tipos dos dois operandos: um é int e o outro é float.",
+      "Quando um int e um float são combinados em uma operação aritmética, qual é o tipo do resultado e como o Python o exibe?"
+    ],
+    "explanation": "Ao combinar int e float, o Python converte o resultado para float. Assim, 3 + 2.0 vale 5.0, exibido com a parte decimal. Não há erro, pois misturar os dois tipos é permitido."
+  },
+  {
+    "id": "VAR-018",
+    "topic": "variaveis",
+    "level": 1,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa imprima Total: 10. Responda só com o nome da função que substitui ___.",
+    "code": [
+      "quantidade = 10",
+      "print('Total: ' + ___(quantidade))"
+    ],
+    "accepted_answers": [
+      "str"
+    ],
+    "hints": [
+      "O operador + entre um texto e um número causa erro. O que precisa acontecer com quantidade antes de ser juntada ao texto?",
+      "Procure a função que transforma um valor em texto."
+    ],
+    "explanation": "O + só junta texto com texto. A função str() converte o número 10 para a string '10', e a concatenação resulta em 'Total: 10'."
+  },
+  {
+    "id": "VAR-019",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "a = 7",
+      "b = 8",
+      "c = 3",
+      "print(a + b // c * 2)"
+    ],
+    "accepted_answers": [
+      "11"
+    ],
+    "hints": [
+      "Considere a precedência: // e * têm a mesma prioridade e são resolvidos da esquerda para a direita; + vem depois.",
+      "Resolva primeiro b // c, depois multiplique o resultado por 2 e só então some a."
+    ],
+    "explanation": "Primeiro, 8 // 3 vale 2. Depois, 2 * 2 vale 4. Por fim, 7 + 4 vale 11. Quem soma antes, como (7 + 8) // 3 * 2, obtém 10, o que contraria a precedência dos operadores."
+  },
+  {
+    "id": "VAR-020",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual valor será impresso? Responda exatamente como o valor aparece na tela.",
+    "code": [
+      "a = int('3')",
+      "b = float('2.5')",
+      "print(a + b)"
+    ],
+    "accepted_answers": [
+      "5.5"
+    ],
+    "hints": [
+      "Descubra o tipo de a e de b depois das conversões.",
+      "Some os valores numéricos. O resultado de int + float é de qual tipo e como é exibido?"
+    ],
+    "explanation": "a recebe o inteiro 3 e b recebe o float 2.5. A soma 3 + 2.5 resulta no float 5.5."
+  },
+  {
+    "id": "VAR-021",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "No programa abaixo, o usuário digita 20 quando input() é executado. O que acontece? Responda só com a letra da alternativa.",
+    "code": [
+      "idade = input()",
+      "print(idade + 1)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Imprime 21."
+      },
+      {
+        "id": "B",
+        "text": "Imprime 201."
+      },
+      {
+        "id": "C",
+        "text": "Ocorre um erro, pois não é possível somar um texto e um número."
+      },
+      {
+        "id": "D",
+        "text": "Imprime 20 1."
+      }
+    ],
+    "correct_option": "C",
+    "hints": [
+      "Pense no tipo do valor que input() devolve, mesmo quando o usuário digita um número.",
+      "O operador + entre texto e número é permitido em Python? Compare com o que acontece quando os dois lados são textos."
+    ],
+    "explanation": "input() sempre devolve uma string, então idade guarda '20'. Somar um texto e um número inteiro gera erro de tipo. Para somar, é preciso converter antes: idade = int(input())."
+  },
+  {
+    "id": "VAR-022",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual valor será impresso? Responda exatamente como o valor aparece na tela.",
+    "code": [
+      "total = 0",
+      "total = total + 7",
+      "total = total + 8",
+      "total = total + 9",
+      "media = total / 3",
+      "print(media)"
+    ],
+    "accepted_answers": [
+      "8.0"
+    ],
+    "hints": [
+      "Primeiro descubra o valor final de total e depois aplique a divisão.",
+      "Lembre o tipo que o operador / produz e como o Python exibe esse tipo, mesmo quando a divisão é exata."
+    ],
+    "explanation": "total acumula 7, 15 e depois 24. Então media = 24 / 3. Como / sempre devolve float, o resultado é 8.0, e não 8."
+  },
+  {
+    "id": "VAR-023",
+    "topic": "variaveis",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria imprimir 5, mas ocorre um erro. Qual é a causa? Responda só com a letra da alternativa.",
+    "code": [
+      "soma = soma + 5",
+      "print(soma)"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Na primeira linha, soma é usada no lado direito antes de receber qualquer valor, então ainda não existe."
+      },
+      {
+        "id": "B",
+        "text": "O número 5 deveria estar entre aspas."
+      },
+      {
+        "id": "C",
+        "text": "O operador + não pode ser usado em atribuições."
+      },
+      {
+        "id": "D",
+        "text": "O print deveria estar antes da atribuição."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Releia a primeira linha: para calcular soma + 5, o Python precisa conhecer o valor atual de soma. Ele conhece?",
+      "Uma variável só passa a existir depois de receber um valor pela primeira vez. Pergunte-se onde soma foi criada."
+    ],
+    "explanation": "Para executar soma = soma + 5, o Python primeiro calcula o lado direito, que usa soma. Como soma ainda não foi criada, ocorre um erro de nome. A correção é inicializar a variável antes: soma = 0."
+  },
+  {
+    "id": "VAR-024",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Um caixa entrega o troco em notas de 20 e de 5 reais. Considere o código abaixo. Qual número será impresso? Responda só com o número.",
+    "code": [
+      "valor = 87",
+      "notas20 = valor // 20",
+      "resto = valor % 20",
+      "notas5 = resto // 5",
+      "resto = resto % 5",
+      "print(resto)"
+    ],
+    "accepted_answers": [
+      "2"
+    ],
+    "hints": [
+      "Faça uma tabela com as variáveis e preencha uma linha por instrução. Cuidado: resto é atualizada mais de uma vez.",
+      "Cada nova atribuição a resto usa o valor que resto tinha naquele momento, e não o da primeira atribuição."
+    ],
+    "explanation": "87 // 20 vale 4 (notas de 20). O resto é 87 % 20 = 7. Com ele, 7 // 5 vale 1 (nota de 5), e o novo resto é 7 % 5 = 2. O print mostra 2, o que sobra após as notas de 20 e de 5."
+  },
+  {
+    "id": "VAR-025",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual será a saída? Responda exatamente como aparece na tela (dois valores separados por espaço).",
+    "code": [
+      "codigo = '5'",
+      "numero = 5",
+      "print(codigo == numero, int(codigo) == numero)"
+    ],
+    "accepted_answers": [
+      "False True"
+    ],
+    "hints": [
+      "Observe o tipo de cada variável: uma delas está entre aspas. Dois valores de tipos diferentes podem ser considerados iguais?",
+      "A segunda comparação usa int(). Avalie cada comparação separadamente e lembre que o print exibe os dois resultados lado a lado, separados por espaço."
+    ],
+    "explanation": "codigo guarda a string '5' e numero guarda o inteiro 5. Um texto e um número nunca são iguais, então a primeira comparação é False. Na segunda, int(codigo) converte para 5, e 5 == 5 é True. O print exibe False True."
+  },
+  {
+    "id": "VAR-026",
+    "topic": "variaveis",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O usuário digita 7 na primeira chamada de input() e 8 na segunda. Qual comando calcula corretamente a média, 7.5? Responda só com a letra da alternativa.",
+    "options": [
+      {
+        "id": "A",
+        "text": "media = int(input()) + int(input()) / 2"
+      },
+      {
+        "id": "B",
+        "text": "media = (int(input()) + int(input())) / 2"
+      },
+      {
+        "id": "C",
+        "text": "media = int(input() + input()) / 2"
+      },
+      {
+        "id": "D",
+        "text": "media = input() + input() / 2"
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Verifique, em cada alternativa, duas coisas: as entradas são convertidas antes de serem somadas? E a divisão por 2 atinge a soma inteira?",
+      "Lembre que input() devolve texto e que, entre + e /, o Python resolve a divisão primeiro. Simule cada alternativa com 7 e 8."
+    ],
+    "explanation": "Em B, as entradas viram inteiros e os parênteses fazem a soma ocorrer antes da divisão: (7 + 8) / 2 = 7.5. Em A, só a segunda entrada é dividida: 7 + 8 / 2 = 11.0. Em C, '7' + '8' junta textos em '78', e a divisão dá 39.0. Em D, não se pode dividir texto por número, o que gera erro."
   }
 ]
