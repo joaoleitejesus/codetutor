@@ -1,4 +1,3 @@
-
 [
   {
     "id": "LIST-001",
@@ -11,10 +10,22 @@
       "print(frutas[1])"
     ],
     "options": [
-      {"id": "A", "text": "maca"},
-      {"id": "B", "text": "banana"},
-      {"id": "C", "text": "uva"},
-      {"id": "D", "text": "Ocorre um erro"}
+      {
+        "id": "A",
+        "text": "maca"
+      },
+      {
+        "id": "B",
+        "text": "banana"
+      },
+      {
+        "id": "C",
+        "text": "uva"
+      },
+      {
+        "id": "D",
+        "text": "Ocorre um erro"
+      }
     ],
     "correct_option": "B",
     "hints": [
@@ -35,7 +46,9 @@
       "fila.append('duda')",
       "print(len(fila))"
     ],
-    "accepted_answers": ["4"],
+    "accepted_answers": [
+      "4"
+    ],
     "hints": [
       "Pense no que append() faz com a lista e em como isso afeta o valor de len().",
       "len() é calculado no momento do print. Quantos elementos a lista tem depois das duas chamadas a append()?"
@@ -52,7 +65,9 @@
       "numeros = [10, 20, 30, 40]",
       "print(numeros[len(numeros) - ___])"
     ],
-    "accepted_answers": ["1"],
+    "accepted_answers": [
+      "1"
+    ],
     "hints": [
       "Se uma lista tem 4 elementos, quais são os seus índices? Qual é o maior?",
       "O último índice é sempre menor que o tamanho da lista. Descubra quanto falta para chegar a ele."
@@ -70,7 +85,9 @@
       "temperaturas[2] = temperaturas[0] + 5",
       "print(temperaturas[2])"
     ],
-    "accepted_answers": ["25"],
+    "accepted_answers": [
+      "25"
+    ],
     "hints": [
       "Em uma atribuição, o lado direito é calculado primeiro. Descubra qual valor sai do lado direito.",
       "O resultado é guardado na posição indicada à esquerda, substituindo o que havia lá. Depois, o print lê essa mesma posição."
@@ -89,10 +106,22 @@
       "    print(nome)"
     ],
     "options": [
-      {"id": "A", "text": "O índice do elemento (0, 1, 2)."},
-      {"id": "B", "text": "O elemento da lista correspondente à volta atual."},
-      {"id": "C", "text": "A lista inteira."},
-      {"id": "D", "text": "O tamanho da lista."}
+      {
+        "id": "A",
+        "text": "O índice do elemento (0, 1, 2)."
+      },
+      {
+        "id": "B",
+        "text": "O elemento da lista correspondente à volta atual."
+      },
+      {
+        "id": "C",
+        "text": "A lista inteira."
+      },
+      {
+        "id": "D",
+        "text": "O tamanho da lista."
+      }
     ],
     "correct_option": "B",
     "hints": [
@@ -115,7 +144,9 @@
       "        cont = cont + 1",
       "print(cont)"
     ],
-    "accepted_answers": ["4"],
+    "accepted_answers": [
+      "4"
+    ],
     "hints": [
       "O contador só aumenta nas voltas em que o if é verdadeiro. Descubra para quais notas isso acontece.",
       "Atenção ao operador >=: uma nota igual a 6 também faz o contador aumentar. Percorra a lista elemento por elemento."
@@ -132,10 +163,22 @@
       "cores = ['azul', 'verde', 'rosa']"
     ],
     "options": [
-      {"id": "A", "text": "for i in range(len(cores)): print(cores[i])"},
-      {"id": "B", "text": "for i in range(len(cores)): print(i)"},
-      {"id": "C", "text": "for i in range(len(cores) + 1): print(cores[i])"},
-      {"id": "D", "text": "for i in range(1, len(cores)): print(cores[i])"}
+      {
+        "id": "A",
+        "text": "for i in range(len(cores)): print(cores[i])"
+      },
+      {
+        "id": "B",
+        "text": "for i in range(len(cores)): print(i)"
+      },
+      {
+        "id": "C",
+        "text": "for i in range(len(cores) + 1): print(cores[i])"
+      },
+      {
+        "id": "D",
+        "text": "for i in range(1, len(cores)): print(cores[i])"
+      }
     ],
     "correct_option": "A",
     "hints": [
@@ -156,7 +199,9 @@
       "    notas[i] = notas[i] + 1",
       "print(notas[0] + notas[2])"
     ],
-    "accepted_answers": ["16"],
+    "accepted_answers": [
+      "16"
+    ],
     "hints": [
       "O laço altera os elementos da lista. Descubra como a lista fica depois de todas as voltas.",
       "O print só é executado depois do laço terminar, então ele lê a lista já modificada. Some os elementos pedidos usando seus novos valores."
@@ -202,7 +247,9 @@
       "seq.append(seq[1] + seq[2])",
       "print(seq[3])"
     ],
-    "accepted_answers": ["3"],
+    "accepted_answers": [
+      "3"
+    ],
     "hints": [
       "Depois do primeiro append(), a lista passa a ter um elemento a mais. Escreva a lista como ela fica a cada passo.",
       "Na segunda chamada, os índices 1 e 2 se referem à lista já atualizada. Depois descubra qual elemento está no índice 3."
@@ -223,10 +270,22 @@
       "print(soma / len(notas))"
     ],
     "options": [
-      {"id": "A", "text": "soma + i acrescenta o índice i, e não o elemento; o correto seria soma + notas[i]."},
-      {"id": "B", "text": "len(notas) deveria ser 2."},
-      {"id": "C", "text": "range(len(notas)) deveria ser range(1, len(notas))."},
-      {"id": "D", "text": "soma deveria começar em 1."}
+      {
+        "id": "A",
+        "text": "soma + i acrescenta o índice i, e não o elemento; o correto seria soma + notas[i]."
+      },
+      {
+        "id": "B",
+        "text": "len(notas) deveria ser 2."
+      },
+      {
+        "id": "C",
+        "text": "range(len(notas)) deveria ser range(1, len(notas))."
+      },
+      {
+        "id": "D",
+        "text": "soma deveria começar em 1."
+      }
     ],
     "correct_option": "A",
     "hints": [
@@ -249,7 +308,9 @@
       "        posicao = i",
       "print(posicao)"
     ],
-    "accepted_answers": ["1"],
+    "accepted_answers": [
+      "1"
+    ],
     "hints": [
       "posicao guarda um índice, e não um valor. Acompanhe como ela muda a cada volta.",
       "Em cada volta, compare precos[i] com o elemento que está na posição guardada em posicao. Veja o que acontece quando os dois valores são iguais, dado o operador usado."
@@ -271,10 +332,22 @@
       "print(cont)"
     ],
     "options": [
-      {"id": "A", "text": "O contador deveria aumentar de 1 em 1, mas está acrescentando valores[0]."},
-      {"id": "B", "text": "O laço deveria começar em 1."},
-      {"id": "C", "text": "A condição deveria usar >= em vez de >."},
-      {"id": "D", "text": "A lista não pode conter números menores que 5."}
+      {
+        "id": "A",
+        "text": "O contador deveria aumentar de 1 em 1, mas está acrescentando valores[0]."
+      },
+      {
+        "id": "B",
+        "text": "O laço deveria começar em 1."
+      },
+      {
+        "id": "C",
+        "text": "A condição deveria usar >= em vez de >."
+      },
+      {
+        "id": "D",
+        "text": "A lista não pode conter números menores que 5."
+      }
     ],
     "correct_option": "A",
     "hints": [
@@ -301,7 +374,9 @@
       "        cont = cont + 1",
       "print(cont)"
     ],
-    "accepted_answers": ["2"],
+    "accepted_answers": [
+      "2"
+    ],
     "hints": [
       "O programa percorre a lista duas vezes. Descubra o que cada percurso calcula antes de olhar o resultado final.",
       "O primeiro percurso produz a média. Calcule-a e compare cada nota com ela no segundo percurso, observando se o teste é > ou >=."
@@ -322,11 +397,356 @@
       "        maior = v",
       "print(maior)"
     ],
-    "accepted_answers": ["valores[0]"],
+    "accepted_answers": [
+      "valores[0]"
+    ],
     "hints": [
       "Pense no que aconteceria se todos os elementos fossem menores que o valor inicial de maior. O if chegaria a ser verdadeiro alguma vez?",
       "O valor inicial de maior deve ser um valor que certamente pertence à lista. Qual elemento pode servir de ponto de partida, independentemente do conteúdo da lista?"
     ],
     "explanation": "Se maior começasse em 0, nenhum número negativo seria maior que ele, e o programa imprimiria 0, que nem está na lista. Começando com valores[0] = -8: -3 > -8, então maior = -3; -15 > -3 é falso. O resultado é -3. Inicializar com o primeiro elemento funciona para qualquer lista não vazia."
+  },
+  {
+    "id": "LIST-016",
+    "topic": "listas",
+    "level": 1,
+    "type": "multiple_choice",
+    "statement": "O que acontece ao executar o código abaixo? Responda só com a letra da alternativa.",
+    "code": [
+      "notas = [7, 8, 9]",
+      "print(notas[3])"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Imprime 9."
+      },
+      {
+        "id": "B",
+        "text": "Imprime 0."
+      },
+      {
+        "id": "C",
+        "text": "Ocorre um erro, pois a lista não tem índice 3."
+      },
+      {
+        "id": "D",
+        "text": "Imprime None."
+      }
+    ],
+    "correct_option": "C",
+    "hints": [
+      "Quantos elementos a lista tem? Escreva o índice de cada um deles.",
+      "O primeiro índice é 0. Veja se existe algum elemento no índice pedido."
+    ],
+    "explanation": "A lista tem 3 elementos, com índices 0, 1 e 2. Pedir notas[3] é acessar uma posição que não existe, o que provoca um erro de índice fora da faixa. O último elemento é notas[2]."
+  },
+  {
+    "id": "LIST-017",
+    "topic": "listas",
+    "level": 1,
+    "type": "short_answer",
+    "statement": "Qual número será impresso? Responda só com o número.",
+    "code": [
+      "itens = ['a', 'b', 'c']",
+      "itens[1] = 'z'",
+      "print(len(itens))"
+    ],
+    "accepted_answers": [
+      "3"
+    ],
+    "hints": [
+      "Pense no que a atribuição itens[1] = 'z' faz: ela acrescenta um elemento ou troca um que já existe?",
+      "Compare a lista antes e depois da atribuição e conte os elementos."
+    ],
+    "explanation": "Atribuir a uma posição substitui o elemento que estava lá: a lista passa de ['a', 'b', 'c'] para ['a', 'z', 'c']. O tamanho não muda, e len(itens) continua sendo 3. Para aumentar a lista, usa-se append()."
+  },
+  {
+    "id": "LIST-018",
+    "topic": "listas",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "compras = [12, 30, 8]",
+      "total = 0",
+      "for preco in compras:",
+      "    total = total + preco",
+      "print(total)"
+    ],
+    "accepted_answers": [
+      "50"
+    ],
+    "hints": [
+      "Em cada volta, preco guarda um elemento da lista. O que acontece com total a cada volta?",
+      "Some os elementos um a um, na ordem, começando de total = 0."
+    ],
+    "explanation": "total começa em 0 e acumula os elementos: 0 + 12 = 12, depois 12 + 30 = 42 e 42 + 8 = 50. O print está fora do laço e mostra 50."
+  },
+  {
+    "id": "LIST-019",
+    "topic": "listas",
+    "level": 2,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que a lista grandes guarde apenas os números estritamente maiores que 6. Ao final, o programa deve imprimir 2. Responda só com o operador que substitui ___.",
+    "code": [
+      "numeros = [3, 6, 5, 12, 7]",
+      "grandes = []",
+      "for n in numeros:",
+      "    if n ___ 6:",
+      "        grandes.append(n)",
+      "print(len(grandes))"
+    ],
+    "accepted_answers": [
+      ">"
+    ],
+    "hints": [
+      "O que acontece com o número 6 em cada operador de comparação? Ele deve entrar na lista grandes?",
+      "Entre > e >=, qual deles deixa o 6 de fora? Confira também se o resultado do print seria 2."
+    ],
+    "explanation": "Com >, entram apenas 12 e 7, e len(grandes) vale 2. Com >=, o 6 também entraria, e o resultado seria 3. Como o enunciado pede números estritamente maiores que 6, o operador correto é >."
+  },
+  {
+    "id": "LIST-020",
+    "topic": "listas",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Qual número será impresso? Responda só com o número.",
+    "code": [
+      "idades = [15, 22, 18, 30, 12]",
+      "print(max(idades) - min(idades))"
+    ],
+    "accepted_answers": [
+      "18"
+    ],
+    "hints": [
+      "max() e min() recebem a lista e devolvem um único valor cada. Qual é cada um deles?",
+      "Descubra primeiro o maior e o menor elemento e só depois faça a subtração do print."
+    ],
+    "explanation": "max(idades) vale 30 e min(idades) vale 12. O print calcula 30 - 12 = 18, a amplitude (diferença entre o maior e o menor valor)."
+  },
+  {
+    "id": "LIST-021",
+    "topic": "listas",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "nomes = ['ana', 'bia', 'caio', 'bia']",
+      "posicao = -1",
+      "for i in range(len(nomes)):",
+      "    if nomes[i] == 'bia':",
+      "        posicao = i",
+      "print(posicao)"
+    ],
+    "accepted_answers": [
+      "3"
+    ],
+    "hints": [
+      "Acompanhe posicao a cada volta: ela muda sempre que a condição é verdadeira.",
+      "Veja se o laço para na primeira vez que encontra 'bia' ou continua até o fim, e o que isso significa para o valor final de posicao."
+    ],
+    "explanation": "Em i = 1, nomes[1] é 'bia', e posicao vira 1. O laço continua, e em i = 3 há outra 'bia', então posicao vira 3. Como nada interrompe o laço, o print mostra a última posição encontrada, 3. O valor inicial -1 indicaria 'não encontrado'."
+  },
+  {
+    "id": "LIST-022",
+    "topic": "listas",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "Observe o código abaixo. Quais produtos são exibidos? Responda só com a letra da alternativa.",
+    "code": [
+      "produtos = ['arroz', 'feijao', 'cafe']",
+      "precos = [20, 8, 15]",
+      "for i in range(len(produtos)):",
+      "    if precos[i] > 10:",
+      "        print(produtos[i])"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "arroz e cafe"
+      },
+      {
+        "id": "B",
+        "text": "20 e 15"
+      },
+      {
+        "id": "C",
+        "text": "feijao"
+      },
+      {
+        "id": "D",
+        "text": "arroz, feijao e cafe"
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Os elementos de produtos e de precos que estão na mesma posição se correspondem. Repare no que o print exibe: o produto ou o preço?",
+      "Para cada índice i, verifique se precos[i] > 10 e, se for, qual elemento de produtos está na mesma posição."
+    ],
+    "explanation": "Os preços maiores que 10 estão nos índices 0 (20) e 2 (15). O print exibe produtos[i], ou seja, 'arroz' e 'cafe'. A alternativa B mostraria os preços, o que exigiria print(precos[i])."
+  },
+  {
+    "id": "LIST-023",
+    "topic": "listas",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "notas = [4, 8, 5, 9]",
+      "for i in range(len(notas)):",
+      "    if notas[i] < 6:",
+      "        notas[i] = 6",
+      "print(notas[0] + notas[2])"
+    ],
+    "accepted_answers": [
+      "12"
+    ],
+    "hints": [
+      "O laço troca por 6 apenas os elementos menores que 6. Descubra quais são.",
+      "O print lê a lista depois de todas as alterações. Quais valores ficam nas posições 0 e 2?"
+    ],
+    "explanation": "Os elementos 4 (posição 0) e 5 (posição 2) são menores que 6 e viram 6, então a lista fica [6, 8, 6, 9]. O print calcula 6 + 6 = 12."
+  },
+  {
+    "id": "LIST-024",
+    "topic": "listas",
+    "level": 3,
+    "type": "fill_blank",
+    "statement": "O programa deve contar quantas vezes uma nota é maior que a nota anterior (resultado esperado: 2). Complete a lacuna com o valor inicial do range. Responda só com o número que substitui ___.",
+    "code": [
+      "notas = [9, 5, 7, 6, 8]",
+      "crescimentos = 0",
+      "for i in range(___, len(notas)):",
+      "    if notas[i] > notas[i - 1]:",
+      "        crescimentos = crescimentos + 1",
+      "print(crescimentos)"
+    ],
+    "accepted_answers": [
+      "1"
+    ],
+    "hints": [
+      "Dentro do laço, o código acessa notas[i - 1]. Qual é o menor valor de i para o qual essa posição anterior faz sentido?",
+      "Se i valesse 0, a primeira nota não teria nota anterior para ser comparada. Escolha o menor i que ainda tem uma nota anterior."
+    ],
+    "explanation": "Começando em 1, as comparações são 5 > 9 (não), 7 > 5 (sim), 6 > 7 (não) e 8 > 6 (sim), o que dá 2. O laço não pode começar em 0, pois a primeira nota não tem nota anterior: a comparação seria feita com uma posição que não corresponde a ela, e o resultado deixaria de ser o esperado. Quando o código compara cada elemento com o vizinho, é preciso ajustar os limites do range."
+  },
+  {
+    "id": "LIST-025",
+    "topic": "listas",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo imprime 'cresce' duas vezes e depois é interrompido com um erro. Qual é a causa? Responda só com a letra da alternativa.",
+    "code": [
+      "valores = [3, 7, 9]",
+      "for i in range(len(valores)):",
+      "    if valores[i] < valores[i + 1]:",
+      "        print('cresce')"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Na última volta, i + 1 vale 3, um índice que não existe na lista."
+      },
+      {
+        "id": "B",
+        "text": "O if compara elementos de tipos diferentes."
+      },
+      {
+        "id": "C",
+        "text": "range(len(valores)) começa em 1 em vez de 0."
+      },
+      {
+        "id": "D",
+        "text": "A lista valores precisa ser uma string."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Acompanhe os valores de i e, para cada um, escreva os dois índices que o if acessa.",
+      "Verifique se os dois índices acessados na última volta existem em uma lista de 3 elementos."
+    ],
+    "explanation": "range(len(valores)) gera 0, 1 e 2. Em i = 0 e i = 1, os dois índices existem, e 3 < 7 e 7 < 9 imprimem 'cresce'. Em i = 2, o programa acessa valores[3], que não existe, e ocorre um erro. A correção é percorrer até o penúltimo índice: range(len(valores) - 1)."
+  },
+  {
+    "id": "LIST-026",
+    "topic": "listas",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "v = [1, 2, 3]",
+      "aux = v[0]",
+      "v[0] = v[2]",
+      "v[2] = aux",
+      "print(v[0] * 10 + v[2])"
+    ],
+    "accepted_answers": [
+      "31"
+    ],
+    "hints": [
+      "Escreva a lista após cada linha. Atenção ao que aux guarda e em que momento.",
+      "O print combina o elemento da posição 0 (multiplicado por 10) com o da posição 2. Descubra os valores finais dessas duas posições."
+    ],
+    "explanation": "aux guarda 1. Depois, v[0] recebe 3 e v[2] recebe o 1 guardado em aux, e a lista fica [3, 2, 1]. O print calcula 3 * 10 + 1 = 31. Sem a variável auxiliar, o valor original de v[0] seria perdido."
+  },
+  {
+    "id": "LIST-027",
+    "topic": "listas",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "a = [1, 2, 3]",
+      "b = [4, 5, 6]",
+      "total = 0",
+      "for i in range(len(a)):",
+      "    total = total + a[i] * b[i]",
+      "print(total)"
+    ],
+    "accepted_answers": [
+      "32"
+    ],
+    "hints": [
+      "As duas listas têm o mesmo tamanho e são percorridas pelo mesmo índice i. Em cada volta, quais elementos são combinados?",
+      "Calcule, para cada posição, o produto entre o elemento de a e o de b na mesma posição, e acumule esses produtos em total."
+    ],
+    "explanation": "Os produtos por posição são 1 * 4 = 4, 2 * 5 = 10 e 3 * 6 = 18, e total acumula 4 + 10 + 18 = 32. Usar o índice permite percorrer duas listas em paralelo."
+  },
+  {
+    "id": "LIST-028",
+    "topic": "listas",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo gera um erro na terceira linha. Qual é a causa? Responda só com a letra da alternativa.",
+    "code": [
+      "fila = []",
+      "fila = fila.append('ana')",
+      "fila.append('bia')"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "append() não devolve a lista, e sim None; depois da segunda linha, fila deixa de ser uma lista."
+      },
+      {
+        "id": "B",
+        "text": "Uma lista vazia não aceita append()."
+      },
+      {
+        "id": "C",
+        "text": "append() só aceita números."
+      },
+      {
+        "id": "D",
+        "text": "É preciso informar o índice onde o elemento será inserido."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Qual é o valor de fila depois da segunda linha? Pense no que o lado direito da atribuição produz.",
+      "append() altera a lista que já existe e não devolve a lista alterada. Pergunte-se o que sobra na variável quando ela recebe esse retorno."
+    ],
+    "explanation": "fila.append('ana') já modifica a lista fila, mas o método não devolve a lista: devolve None. Ao escrever fila = fila.append('ana'), fila passa a valer None, e a chamada seguinte falha. O correto é chamar append() sem atribuir o resultado."
   }
 ]
