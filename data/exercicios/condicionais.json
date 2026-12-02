@@ -37,7 +37,7 @@
     "correct_option": "D",
     "hints": [
       "Compare o valor de idade com 18 usando o operador >=.",
-      "Como 17 não é maior nem igual a 18, a condição é falsa e o bloco else é executado."
+      "Verifique se 17 satisfaz a condição e escolha o bloco correspondente. Atenção também à grafia exata do texto impresso."
     ],
     "explanation": "A condição idade >= 18 é falsa para idade = 17. Por isso, o programa executa o else e imprime 'menor'."
   },
@@ -73,7 +73,7 @@
     "correct_option": "C",
     "hints": [
       "Repare no símbolo usado entre x e 5 na condição.",
-      "Em Python, = atribui um valor; para comparar igualdade, use ==."
+      "Pergunte-se qual é a função do sinal = em Python e se ele pode ser usado onde se espera uma condição."
     ],
     "explanation": "O código gera um erro de sintaxe porque a condição usa =, que é o operador de atribuição. Para verificar se x é igual a 5, seria necessário usar ==."
   },
@@ -93,7 +93,7 @@
     ],
     "hints": [
       "A primeira palavra de uma estrutura condicional inicia o teste de uma condição.",
-      "Em Python, a palavra-chave que inicia uma condição é if."
+      "Essa palavra decide se o bloco indentado logo abaixo será executado ou não, dependendo de uma condição."
     ],
     "explanation": "A palavra if inicia uma estrutura condicional. Como semaforo é igual a 'vermelho', o programa imprime 'esperar abrir'."
   },
@@ -115,7 +115,7 @@
     ],
     "hints": [
       "Compare o valor de idade com 18 usando o operador >.",
-      "O operador > exige que idade seja estritamente maior que 18; como idade vale 18, o else é executado."
+      "Pergunte-se se o valor 18 é estritamente maior que 18 ou se é apenas igual a ele."
     ],
     "explanation": "A condição idade > 18 é falsa quando idade vale exatamente 18. Por isso, o bloco else imprime 'menor'."
   },
@@ -151,8 +151,8 @@
     ],
     "correct_option": "B",
     "hints": [
-      "Observe quais linhas estão indentadas dentro do if e qual está fora dele.",
-      "Como nota vale 4, o if é falso; o print('fim') está fora do bloco e sempre é executado."
+      "Pergunte-se primeiro se a condição nota >= 7 é verdadeira para nota = 4.",
+      "Depois, repare na indentação do print('fim'): ele pertence ao bloco do if ou está fora dele?"
     ],
     "explanation": "A condição nota >= 7 é falsa, então 'aprovado' não é impresso. Como print('fim') não está indentado dentro do if, ele é executado independentemente da condição."
   },
@@ -190,7 +190,7 @@
     "correct_option": "C",
     "hints": [
       "Verifique se o segundo if depende do primeiro ou se é uma condição independente.",
-      "Os dois if são independentes. Como 10 > 5 e 10 > 8 são verdadeiros, ambos os prints são executados."
+      "Avalie cada condição separadamente, com x = 10. O fato de uma delas ser verdadeira impede a outra de ser testada?"
     ],
     "explanation": "Como são dois comandos if independentes, cada condição é avaliada separadamente. As duas são verdadeiras para x = 10, então o programa imprime A e depois B."
   },
@@ -198,35 +198,25 @@
     "id": "COND-008",
     "topic": "condicionais",
     "level": 3,
-    "type": "multiple_choice",
-    "statement": "Qual valor será impresso pelo código? Responda só com a letra da alternativa.",
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual palavra será impressa? Responda só com a palavra exibida.",
     "code": [
-      "print(not 5 > 3 or 2 > 1)"
+      "fim_de_semana = True",
+      "chovendo = True",
+      "tem_guarda_chuva = False",
+      "if fim_de_semana or chovendo and tem_guarda_chuva:",
+      "    print('passeio')",
+      "else:",
+      "    print('casa')"
     ],
-    "options": [
-      {
-        "id": "A",
-        "text": "True"
-      },
-      {
-        "id": "B",
-        "text": "False"
-      },
-      {
-        "id": "C",
-        "text": "5"
-      },
-      {
-        "id": "D",
-        "text": "Ocorre um erro"
-      }
+    "accepted_answers": [
+      "passeio"
     ],
-    "correct_option": "A",
     "hints": [
-      "Resolva primeiro as comparações e depois aplique not e or.",
-      "5 > 3 é True, então not True vira False. Já 2 > 1 é True; False or True resulta em True."
+      "Em expressões lógicas, o Python resolve primeiro o not, depois o and e só depois o or. Identifique onde estão o and e o or na condição.",
+      "Avalie primeiro a parte ligada pelo and e use esse resultado como um dos lados do or."
     ],
-    "explanation": "Primeiro, 5 > 3 resulta em True e 2 > 1 também resulta em True. O not transforma o primeiro True em False; depois, False or True resulta em True."
+    "explanation": "Pela precedência, o and é resolvido antes do or: chovendo and tem_guarda_chuva resulta em True and False = False. Depois, fim_de_semana or False resulta em True or False = True, e o programa imprime 'passeio'. Quem lê a condição da esquerda para a direita, como (fim_de_semana or chovendo) and tem_guarda_chuva, obtém False e erra."
   },
   {
     "id": "COND-009",
@@ -255,7 +245,7 @@
     "correct_option": "B",
     "hints": [
       "A condição precisa aceitar os dois limites e exigir que a idade esteja dentro do intervalo.",
-      "Use >= para incluir 13, <= para incluir 17 e and para exigir que ambas as comparações sejam verdadeiras."
+      "Teste cada alternativa com valores dentro do intervalo (13, 15 e 17) e fora dele (12 e 18). A alternativa correta acerta todos os casos."
     ],
     "explanation": "A condição idade >= 13 and idade <= 17 inclui os extremos do intervalo e só é verdadeira quando as duas comparações são verdadeiras."
   },
@@ -295,7 +285,7 @@
     "correct_option": "A",
     "hints": [
       "Em uma sequência if/elif/else, as condições são verificadas na ordem em que aparecem.",
-      "Como numero >= 5 já é verdadeiro, o primeiro bloco é executado e o elif não é avaliado."
+      "Verifique a primeira condição. Depois, pergunte-se o que acontece com as condições seguintes de um if/elif/else quando uma delas já se mostrou verdadeira."
     ],
     "explanation": "A condição numero >= 5 é verdadeira para numero = 10. Por isso, o programa imprime A e não verifica o elif."
   },
@@ -335,7 +325,7 @@
     "correct_option": "B",
     "hints": [
       "Leia as condições na ordem em que aparecem e veja qual delas é satisfeita primeiro.",
-      "Como 8 >= 5 é verdadeiro, o primeiro bloco é executado e o elif não é avaliado. Reordene as condições para testar primeiro a nota mais alta."
+      "Teste nota = 8 na primeira condição. Depois, pergunte-se o que acontece com o elif quando o if já foi verdadeiro e se a ordem das condições importa."
     ],
     "explanation": "Em uma sequência if/elif/else, depois que uma condição é verdadeira, as condições seguintes não são avaliadas. Como nota >= 5 aparece primeiro, a nota 8 entra nesse bloco. Para classificar corretamente, a condição mais específica ou mais alta deve vir antes."
   },
@@ -376,7 +366,7 @@
     "correct_option": "B",
     "hints": [
       "A primeira condição exige que as duas expressões sejam verdadeiras por causa do and.",
-      "A idade satisfaz idade >= 18, mas tem_carteira é False. Então a primeira condição falha e o elif é verdadeiro."
+      "Avalie separadamente cada parte da primeira condição e lembre quando um and é verdadeiro. Só depois siga para a condição seguinte, se necessário."
     ],
     "explanation": "A primeira condição é falsa porque tem_carteira vale False. Em seguida, idade >= 18 é verdadeira, então o programa imprime 'é maior de idade'."
   },
@@ -402,7 +392,7 @@
     ],
     "hints": [
       "Primeiro avalie a condição da idade; depois, se entrar nesse bloco, avalie tem_ingresso.",
-      "A idade 20 satisfaz idade >= 18. Dentro desse bloco, tem_ingresso é False, então o else interno imprime 'sem ingresso'."
+      "Siga o caminho do programa: primeiro a condição externa; depois, somente se ela for verdadeira, a condição interna e o seu else."
     ],
     "explanation": "A condição da idade é verdadeira, então o programa entra no primeiro bloco. Como tem_ingresso é False, executa o else interno e imprime 'sem ingresso'."
   },
@@ -436,18 +426,18 @@
     "correct_option": "B",
     "hints": [
       "A expressão precisa aceitar compras exatamente iguais a R$ 100 e também valores maiores.",
-      "O operador >= significa 'maior ou igual'. Ele inclui o valor 100 e todos os valores acima dele."
+      "Pense em três casos: valor menor que 100, igual a 100 e maior que 100. Em quais deles deve haver desconto? Compare com cada alternativa."
     ],
     "explanation": "A condição valor >= 100 verifica se o valor é maior ou igual a 100. Assim, compras de exatamente R$ 100 e compras acima desse valor recebem o desconto."
   },
   {
     "id": "COND-015",
     "topic": "condicionais",
-    "level": 3,
+    "level": 2,
     "type": "predict_output",
     "statement": "Considere o código abaixo. Qual texto será impresso? Responda só com o texto exibido.",
     "code": [
-      "n = 15",
+      "n = 10",
       "if n % 3 == 0:",
       "    print('Fizz')",
       "elif n % 5 == 0:",
@@ -456,20 +446,20 @@
       "    print(n)"
     ],
     "accepted_answers": [
-      "Fizz"
+      "Buzz"
     ],
     "hints": [
-      "Calcule primeiro o resto da divisão de 15 por 3 e veja qual condição aparece primeiro.",
-      "15 % 3 é 0, então a primeira condição é verdadeira. O elif não é avaliado depois que o if é executado."
+      "Teste as condições na ordem em que aparecem, começando por n % 3 == 0. O que o operador % calcula?",
+      "Calcule o resto de 10 dividido por 3 e, se necessário, o resto de 10 dividido por 5. Pare na primeira condição verdadeira."
     ],
-    "explanation": "Como 15 é divisível por 3, n % 3 == 0 é verdadeiro e o programa imprime 'Fizz'. A condição do elif não é avaliada."
+    "explanation": "10 % 3 vale 1, então a primeira condição é falsa. 10 % 5 vale 0, então o elif é verdadeiro e o programa imprime 'Buzz'. O else, que imprimiria o próprio número, não é executado."
   },
   {
     "id": "COND-016",
     "topic": "condicionais",
-    "level": 3,
+    "level": 2,
     "type": "multiple_choice",
-    "statement": "O código abaixo deveria imprimir 'aprovado' quando a nota fosse 7 ou mais, mas a condição foi escrita ao contrário. Qual alteração corrige o problema? Responda só com a letra da alternativa.",
+    "statement": "O código abaixo deveria imprimir 'aprovado' quando a nota fosse 7 ou mais, mas imprime 'reprovado' para nota = 8. Qual alteração corrige o problema? Responda só com a letra da alternativa.",
     "code": [
       "nota = 8",
       "if nota < 7:",
@@ -497,8 +487,8 @@
     ],
     "correct_option": "A",
     "hints": [
-      "Compare a condição atual com a regra: aprovação acontece a partir de 7, incluindo o próprio 7.",
-      "A condição deve ser verdadeira quando nota for 7 ou maior. O operador adequado é >=."
+      "Teste a regra com uma nota aprovada (8) e uma reprovada (5): em cada caso, a condição atual é verdadeira ou falsa?",
+      "Veja se a condição atual seleciona as notas certas ou as opostas. Depois, atenção ao limite: o 7 deve ser aprovado ou não?"
     ],
     "explanation": "A condição nota < 7 seleciona notas abaixo de 7, o contrário do desejado. Substituindo por nota >= 7, o programa aprova notas iguais ou superiores a 7."
   },
@@ -522,8 +512,373 @@
     ],
     "hints": [
       "Compare o valor de temperatura com 30 em cada condição.",
-      "A temperatura é exatamente 30. Portanto, as duas primeiras condições são falsas."
+      "Teste cada condição, na ordem, com temperatura = 30. O que significa nenhuma delas ser verdadeira?"
     ],
     "explanation": "Como temperatura > 30 e temperatura < 30 são falsas, o programa executa o bloco else e imprime 'agradavel'."
+  },
+  {
+    "id": "COND-018",
+    "topic": "condicionais",
+    "level": 1,
+    "type": "fill_blank",
+    "statement": "Complete a lacuna para que o programa identifique se o número é par. Responda só com o número que substitui ___.",
+    "code": [
+      "numero = 10",
+      "if numero % 2 == ___:",
+      "    print('par')"
+    ],
+    "accepted_answers": [
+      "0"
+    ],
+    "hints": [
+      "O operador % devolve o resto de uma divisão. Qual resto você espera ao dividir um número par por 2?",
+      "Teste com alguns números pares, como 4 e 8, dividindo por 2, e veja qual resto aparece. Depois, compare com um número ímpar."
+    ],
+    "explanation": "O resto da divisão de um número par por 2 é sempre 0 (10 % 2 = 0), enquanto um número ímpar deixa resto 1. Por isso, numero % 2 == 0 identifica números pares."
+  },
+  {
+    "id": "COND-019",
+    "topic": "condicionais",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual palavra será impressa? Responda só com a palavra exibida.",
+    "code": [
+      "senha = 'abc123'",
+      "digitada = 'ABC123'",
+      "if senha == digitada:",
+      "    print('liberado')",
+      "else:",
+      "    print('negado')"
+    ],
+    "accepted_answers": [
+      "negado"
+    ],
+    "hints": [
+      "Compare as duas strings caractere por caractere. Elas são exatamente iguais?",
+      "Em Python, letras maiúsculas e minúsculas são caracteres diferentes. Veja como isso afeta o resultado do ==."
+    ],
+    "explanation": "O operador == só considera duas strings iguais se todos os caracteres forem idênticos, inclusive maiúsculas e minúsculas. 'abc123' e 'ABC123' são diferentes, então o else é executado e o programa imprime 'negado'."
+  },
+  {
+    "id": "COND-020",
+    "topic": "condicionais",
+    "level": 1,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual palavra será impressa? Responda só com a palavra exibida.",
+    "code": [
+      "temperatura = 25",
+      "if temperatura > 30:",
+      "    mensagem = 'calor'",
+      "else:",
+      "    mensagem = 'ameno'",
+      "print(mensagem)"
+    ],
+    "accepted_answers": [
+      "ameno"
+    ],
+    "hints": [
+      "Repare que o print está fora do if/else. O que cada ramo faz com a variável mensagem?",
+      "Descubra qual ramo é executado para temperatura = 25 e que valor mensagem recebe nele."
+    ],
+    "explanation": "Como 25 > 30 é falso, o programa executa o else, e mensagem recebe 'ameno'. O print, que está fora da estrutura, exibe o valor que mensagem guarda: 'ameno'."
+  },
+  {
+    "id": "COND-021",
+    "topic": "condicionais",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Considere o código abaixo. Qual palavra será exibida? Responda só com a palavra exibida.",
+    "code": [
+      "hora = 14",
+      "if hora < 6 or hora > 22:",
+      "    print('fechado')",
+      "else:",
+      "    print('aberto')"
+    ],
+    "accepted_answers": [
+      "aberto"
+    ],
+    "hints": [
+      "Avalie separadamente cada comparação ligada pelo or: hora < 6 e hora > 22.",
+      "Um or só é verdadeiro se pelo menos uma das comparações for verdadeira. Veja se isso ocorre para hora = 14 e qual bloco será executado."
+    ],
+    "explanation": "Para hora = 14, hora < 6 é falsa e hora > 22 também é falsa. Como nenhuma das duas é verdadeira, o or resulta em False e o else é executado, imprimindo 'aberto'."
+  },
+  {
+    "id": "COND-022",
+    "topic": "condicionais",
+    "level": 2,
+    "type": "fill_blank",
+    "statement": "Um cinema dá desconto para crianças com menos de 12 anos e para idosos com 65 anos ou mais. Complete a lacuna para que a pessoa de 70 anos receba o desconto. Responda só com o operador lógico que substitui ___.",
+    "code": [
+      "idade = 70",
+      "if idade < 12 ___ idade >= 65:",
+      "    print('desconto')"
+    ],
+    "accepted_answers": [
+      "or"
+    ],
+    "hints": [
+      "Pergunte-se se existe alguma idade que seja, ao mesmo tempo, menor que 12 e maior ou igual a 65.",
+      "Os dois grupos nunca se sobrepõem. Qual operador torna a condição verdadeira quando apenas um dos grupos é satisfeito?"
+    ],
+    "explanation": "Ninguém tem menos de 12 anos e 65 anos ou mais ao mesmo tempo, então com and a condição nunca seria verdadeira. Com or, basta pertencer a um dos grupos: 70 >= 65 é verdadeiro, e o desconto é concedido."
+  },
+  {
+    "id": "COND-023",
+    "topic": "condicionais",
+    "level": 2,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual número será impresso na tela? Responda só com o número.",
+    "code": [
+      "pontos = 0",
+      "nota = 9",
+      "if nota >= 5:",
+      "    pontos = pontos + 1",
+      "if nota >= 7:",
+      "    pontos = pontos + 2",
+      "elif nota >= 9:",
+      "    pontos = pontos + 3",
+      "print(pontos)"
+    ],
+    "accepted_answers": [
+      "3"
+    ],
+    "hints": [
+      "Há dois comandos if separados. Descubra quais condições formam uma mesma sequência if/elif.",
+      "O primeiro if é independente. O elif pertence ao segundo if e só é testado se a condição desse segundo if for falsa. Acompanhe pontos a cada passo."
+    ],
+    "explanation": "O primeiro if é verdadeiro (9 >= 5), e pontos vira 1. O segundo if também é verdadeiro (9 >= 7), e pontos vira 3. Como esse if foi executado, o elif não é avaliado, mesmo que 9 >= 9 seja verdadeiro. O print mostra 3."
+  },
+  {
+    "id": "COND-024",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo. Qual é a última linha exibida na tela? Responda só com a letra exibida.",
+    "code": [
+      "x = 4",
+      "if x > 3:",
+      "    print('a')",
+      "if x > 4:",
+      "    print('b')",
+      "else:",
+      "    print('c')"
+    ],
+    "accepted_answers": [
+      "c"
+    ],
+    "hints": [
+      "Procure a qual if cada else pertence, observando a indentação.",
+      "Os dois if são independentes: o else está alinhado com o segundo. Avalie cada um deles, separadamente, com x = 4."
+    ],
+    "explanation": "O primeiro if é verdadeiro (4 > 3) e imprime 'a'. O segundo if é falso (4 > 4), então seu else é executado e imprime 'c'. A última linha é 'c'. Quem associa o else ao primeiro if conclui, por engano, que só 'a' seria impresso."
+  },
+  {
+    "id": "COND-025",
+    "topic": "condicionais",
+    "level": 2,
+    "type": "short_answer",
+    "statement": "Considere o código abaixo. Qual valor será impresso? Responda só com o número.",
+    "code": [
+      "valor = 250",
+      "desconto = 0",
+      "if valor >= 100:",
+      "    desconto = 10",
+      "if valor >= 200:",
+      "    desconto = 20",
+      "print(valor - desconto)"
+    ],
+    "accepted_answers": [
+      "230"
+    ],
+    "hints": [
+      "Os dois if são independentes. Verifique, para valor = 250, quais condições são verdadeiras.",
+      "Quando as duas são verdadeiras, a variável desconto recebe dois valores, um depois do outro. Qual deles permanece quando o print é executado?"
+    ],
+    "explanation": "Com valor = 250, as duas condições são verdadeiras. Primeiro desconto vira 10, e depois é substituído por 20. O print calcula 250 - 20 = 230."
+  },
+  {
+    "id": "COND-026",
+    "topic": "condicionais",
+    "level": 2,
+    "type": "multiple_choice",
+    "statement": "Uma loja só aceita pagamentos de R$ 10 a R$ 100, incluindo esses dois valores. Qual condição identifica um valor INVÁLIDO? Responda só com a letra da alternativa.",
+    "options": [
+      {
+        "id": "A",
+        "text": "valor < 10 or valor > 100"
+      },
+      {
+        "id": "B",
+        "text": "valor < 10 and valor > 100"
+      },
+      {
+        "id": "C",
+        "text": "valor <= 10 or valor >= 100"
+      },
+      {
+        "id": "D",
+        "text": "valor > 10 or valor < 100"
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Escreva primeiro quando o valor é válido. O inválido é todo o resto: valores abaixo do mínimo ou acima do máximo.",
+      "Teste cada alternativa com 5, 10, 50, 100 e 150. A correta aponta 5 e 150 como inválidos e aceita 10, 50 e 100."
+    ],
+    "explanation": "Um valor é inválido se estiver abaixo de 10 ou acima de 100, e o or expressa isso. A B nunca é verdadeira, pois nenhum número é menor que 10 e maior que 100 ao mesmo tempo. A C rejeita os limites 10 e 100, que são válidos. A D é verdadeira para qualquer número."
+  },
+  {
+    "id": "COND-027",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo, que classifica um ano. Qual palavra será impressa? Responda só com a palavra exibida.",
+    "code": [
+      "ano = 2100",
+      "if ano % 400 == 0:",
+      "    print('bissexto')",
+      "elif ano % 100 == 0:",
+      "    print('comum')",
+      "elif ano % 4 == 0:",
+      "    print('bissexto')",
+      "else:",
+      "    print('comum')"
+    ],
+    "accepted_answers": [
+      "comum"
+    ],
+    "hints": [
+      "Teste as condições na ordem. Calcule o resto de 2100 por 400 e, se necessário, por 100.",
+      "Pare na primeira condição verdadeira. Um número pode ser divisível por 4 e ainda assim ser capturado por uma condição anterior."
+    ],
+    "explanation": "2100 % 400 vale 100, então a primeira condição é falsa. 2100 % 100 vale 0, então o primeiro elif é verdadeiro e o programa imprime 'comum'. Embora 2100 também seja divisível por 4, essa condição vem depois e não é avaliada. A ordem das condições faz parte da regra."
+  },
+  {
+    "id": "COND-028",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "O programa abaixo deveria imprimir 'dentro' apenas para valores entre 5 e 10, mas imprime 'dentro' para x = 25. Qual é o problema? Responda só com a letra da alternativa.",
+    "code": [
+      "x = 25",
+      "if x > 5 or x < 10:",
+      "    print('dentro')",
+      "else:",
+      "    print('fora')"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Com or, basta uma comparação ser verdadeira, e todo número é maior que 5 ou menor que 10; o correto seria and."
+      },
+      {
+        "id": "B",
+        "text": "O else deveria ser um elif."
+      },
+      {
+        "id": "C",
+        "text": "As comparações > e < deveriam ser >= e <=."
+      },
+      {
+        "id": "D",
+        "text": "A variável x deveria ser uma string."
+      }
+    ],
+    "correct_option": "A",
+    "hints": [
+      "Avalie cada comparação separadamente com x = 25 e depois combine os resultados com o operador usado.",
+      "Existe algum número que não seja maior que 5 e também não seja menor que 10? Pense no que isso diz sobre a condição escrita."
+    ],
+    "explanation": "Com x = 25, x > 5 é verdadeiro, e isso basta para o or ser verdadeiro. Na verdade, todo número é maior que 5 ou menor que 10, então a condição nunca é falsa. Para exigir que os dois limites sejam respeitados, o operador correto é and: x > 5 and x < 10."
+  },
+  {
+    "id": "COND-029",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "predict_output",
+    "statement": "Considere o código abaixo, que simula um pagamento com limite extra. Qual é a última linha exibida na tela? Responda só com o que aparece nessa linha.",
+    "code": [
+      "saldo = 100",
+      "valor = 120",
+      "if valor <= saldo:",
+      "    saldo = saldo - valor",
+      "    print('ok')",
+      "elif valor <= saldo + 50:",
+      "    saldo = saldo - valor",
+      "    print('especial')",
+      "else:",
+      "    print('negado')",
+      "print(saldo)"
+    ],
+    "accepted_answers": [
+      "-20"
+    ],
+    "hints": [
+      "Descubra qual dos três ramos é executado, testando as condições na ordem.",
+      "Dentro do ramo escolhido, o saldo é alterado antes de ser impresso na última linha. Calcule o valor final de saldo."
+    ],
+    "explanation": "120 <= 100 é falso. 120 <= 100 + 50 é verdadeiro, então o programa executa o elif: saldo vira 100 - 120 = -20 e imprime 'especial'. Depois, o último print mostra -20."
+  },
+  {
+    "id": "COND-030",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "short_answer",
+    "statement": "O trecho abaixo é executado com a variável nota já definida, guardando um número inteiro de 0 a 10. Para qual valor de nota nada é impresso? Responda só com o número.",
+    "code": [
+      "if nota > 7:",
+      "    print('aprovado')",
+      "elif nota < 7:",
+      "    print('reprovado')"
+    ],
+    "accepted_answers": [
+      "7"
+    ],
+    "hints": [
+      "Pense nas duas condições: elas cobrem todos os números de 0 a 10 ou algum valor ficou de fora?",
+      "Escreva os valores que satisfazem cada condição e procure o único valor inteiro de 0 a 10 que não pertence a nenhuma das duas."
+    ],
+    "explanation": "nota > 7 cobre 8, 9 e 10; nota < 7 cobre de 0 a 6. O valor 7 não é maior nem menor que 7, então nenhuma condição é verdadeira, e como não há else, nada é impresso. Em sequências de condições, vale conferir se todos os casos possíveis estão cobertos."
+  },
+  {
+    "id": "COND-031",
+    "topic": "condicionais",
+    "level": 3,
+    "type": "multiple_choice",
+    "statement": "Para qual valor de x o programa abaixo imprime B? Responda só com a letra da alternativa.",
+    "code": [
+      "if x > 10:",
+      "    print('A')",
+      "elif x > 5 and x % 2 == 0:",
+      "    print('B')",
+      "else:",
+      "    print('C')"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      }
+    ],
+    "correct_option": "B",
+    "hints": [
+      "Descubra o que precisa ser verdadeiro, e o que precisa ser falso, para que o print('B') seja executado.",
+      "Para chegar ao elif, x > 10 precisa ser falso. Depois, x precisa ser maior que 5 e ter resto 0 na divisão por 2. Teste as alternativas com essas exigências."
+    ],
+    "explanation": "Para imprimir B, x > 10 deve ser falso e, ao mesmo tempo, x > 5 and x % 2 == 0 deve ser verdadeiro. O 6 atende (6 <= 10, 6 > 5 e 6 é par). O 4 não é maior que 5 (imprime C), o 7 é ímpar (imprime C) e o 12 é maior que 10 (imprime A)."
   }
 ]
