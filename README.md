@@ -2,7 +2,7 @@
 
 Tutor web de Python para iniciantes, feito para o projeto final de APC (UnB). Em vez de entregar a resposta, o CodeTutor libera a ajuda aos poucos: o estudante tem até 3 tentativas, recebe uma dica leve no primeiro erro, uma dica mais direta no segundo e só depois a explicação.
 
-**App publicado:** (https://codetutor-xtvhhxc8apkdgf5lckpvct.streamlit.app/)
+**App publicado:** https://codetutor-xtvhhxc8apkdgf5lckpvct.streamlit.app/
 **Autores:** João Leite de Jesus e Diovani Vinicius · Professor: Edison Ishikawa
 
 ## O que ele faz
