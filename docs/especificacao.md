@@ -1,8 +1,8 @@
-# CodeTutor — Especificação do Projeto
+# CodeTutor: Especificação do Projeto
 
-**Status:** Em desenvolvimento  
-**Versão do documento:** 0.1  
-**Última atualização:** 26/10/2026
+**Status:** Entrega final (MVP)  
+**Versão do documento:** 1.0  
+**Última atualização:** dezembro de 2026
 
 ## 1. Visão geral
 
@@ -68,29 +68,29 @@ Estudantes que estão começando a aprender programação em Python e precisam d
 
 Os requisitos funcionais descrevem o que o sistema deve fazer.
 
-- **RF01 — Diagnóstico:** permitir que o estudante responda a questões iniciais para identificar conhecimentos e dificuldades.
-- **RF02 — Seleção de exercícios:** disponibilizar exercícios filtrados por assunto e nível.
-- **RF03 — Apresentação:** exibir o enunciado e os elementos necessários para responder a cada tipo de questão.
-- **RF04 — Correção:** avaliar a resposta segundo as regras definidas para o tipo de exercício.
-- **RF05 — Dicas:** disponibilizar dicas progressivas quando solicitadas pelo estudante.
-- **RF06 — Explicação:** apresentar a resposta esperada e explicar o raciocínio após a tentativa, conforme as regras de feedback.
-- **RF07 — Progressão:** selecionar o próximo exercício com base em regras programadas e no desempenho registrado.
-- **RF08 — Histórico:** registrar e consultar tentativas, respostas e resultados.
-- **RF09 — Desempenho:** apresentar indicadores de aproveitamento geral e por assunto.
-- **RF10 — Material de apoio:** permitir que o estudante consulte explicações e exemplos relacionados aos conteúdos.
-- **RF11 — Validação:** verificar entradas e dados dos exercícios, tratando erros previsíveis sem interromper indevidamente a aplicação.
+- **RF01: Diagnóstico:** permitir que o estudante responda a questões iniciais para identificar conhecimentos e dificuldades.
+- **RF02: Seleção de exercícios:** disponibilizar exercícios filtrados por assunto e nível.
+- **RF03: Apresentação:** exibir o enunciado e os elementos necessários para responder a cada tipo de questão.
+- **RF04: Correção:** avaliar a resposta segundo as regras definidas para o tipo de exercício.
+- **RF05: Dicas:** disponibilizar dicas progressivas quando solicitadas pelo estudante.
+- **RF06: Explicação:** apresentar a resposta esperada e explicar o raciocínio após a tentativa, conforme as regras de feedback.
+- **RF07: Progressão:** selecionar o próximo exercício com base em regras programadas e no desempenho registrado.
+- **RF08: Histórico:** registrar e consultar tentativas, respostas e resultados.
+- **RF09: Desempenho:** apresentar indicadores de aproveitamento geral e por assunto.
+- **RF10: Material de apoio:** permitir que o estudante consulte explicações e exemplos relacionados aos conteúdos.
+- **RF11: Validação:** verificar entradas e dados dos exercícios, tratando erros previsíveis sem interromper indevidamente a aplicação.
 
 ## 7. Requisitos não funcionais
 
 Os requisitos não funcionais definem condições de qualidade e funcionamento.
 
-- **RNF01 — Usabilidade:** apresentar navegação clara e adequada a iniciantes.
-- **RNF02 — Responsividade:** permitir utilização em navegadores de computadores e dispositivos móveis.
-- **RNF03 — Manutenibilidade:** separar interface, lógica pedagógica e persistência de dados em módulos distintos.
-- **RNF04 — Confiabilidade:** validar os dados dos exercícios e testar as regras principais do sistema.
-- **RNF05 — Privacidade:** coletar apenas os dados necessários ao funcionamento e à avaliação, evitando exposição de informações pessoais.
-- **RNF06 — Reprodutibilidade:** documentar a instalação, as dependências e as instruções de execução.
-- **RNF07 — Transparência pedagógica:** utilizar regras de seleção e correção que possam ser compreendidas e explicadas pela equipe.
+- **RNF01: Usabilidade:** apresentar navegação clara e adequada a iniciantes.
+- **RNF02: Responsividade:** permitir utilização em navegadores de computadores e dispositivos móveis.
+- **RNF03: Manutenibilidade:** separar interface, lógica pedagógica e persistência de dados em módulos distintos.
+- **RNF04: Confiabilidade:** validar os dados dos exercícios e testar as regras principais do sistema.
+- **RNF05: Privacidade:** coletar apenas os dados necessários ao funcionamento e à avaliação, evitando exposição de informações pessoais.
+- **RNF06: Reprodutibilidade:** documentar a instalação, as dependências e as instruções de execução.
+- **RNF07: Transparência pedagógica:** utilizar regras de seleção e correção que possam ser compreendidas e explicadas pela equipe.
 
 ## 8. Arquitetura do sistema
 
@@ -204,3 +204,28 @@ Os seguintes pontos deverão ser definidos e atualizados durante o desenvolvimen
 - Regras detalhadas de correção para cada tipo de questão.
 - Critérios de seleção do próximo exercício.
 - Procedimentos de coleta e análise de dados acordados com o orientador.
+
+
+## 16. Estado final do MVP (versão 1.0)
+
+Este quadro compara o que a especificação previa com o que foi entregue.
+
+| Item | Estado | Observação |
+| --- | --- | --- |
+| RF02 Seleção de exercícios | Parcial | Ordem por assunto, nível e identificador, com retomada do primeiro exercício não concluído. Sem filtro escolhido pelo estudante. |
+| RF03 Apresentação | Entregue | Os 4 formatos de questão. |
+| RF04 Correção | Entregue | Regras por tipo, com respostas aceitas. |
+| RF05 Dicas | Entregue | Duas dicas progressivas por exercício. |
+| RF06 Explicação | Entregue | Após acerto ou terceira tentativa. |
+| RF08 Histórico | Entregue | SQLite local e Supabase, com exportação em CSV. |
+| RF11 Validação | Entregue | Validador dos exercícios e tratamento de entradas inválidas. |
+| RF01 Diagnóstico | Não entregue | `diagnostico.py` previsto, não implementado. |
+| RF07 Progressão adaptativa | Não entregue | Regra planejada: 3 acertos seguidos sobem o nível, 2 erros seguidos descem, e prioridade ao assunto menos praticado ou mais errado. |
+| RF09 Desempenho | Não entregue | Painel de gráficos com pandas e matplotlib, planejado. A análise da pesquisa está em `analise/analise.py`. |
+| RF10 Material de apoio | Não entregue | Previsto como trabalho futuro. |
+
+Decisões que mudaram desde a versão 0.1:
+
+- O histórico passou a ter cópia na nuvem (Supabase), porque o SQLite local se perde no Streamlit Community Cloud.
+- O conjunto de assuntos entregue é variáveis, condicionais, repetição e listas (112 exercícios). Dicionários e arquivos ficaram fora.
+- A avaliação foi um piloto com 12 voluntários em dois grupos, com pré-teste e pós-teste de 16 questões em duas formas (A e B).

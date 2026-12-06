@@ -1,0 +1,13 @@
+codigo,grupo,forma_pre,forma_pos,pre_variaveis,pre_condicionais,pre_repeticao,pre_listas,pos_variaveis,pos_condicionais,pos_repeticao,pos_listas,exercicios_app,sessoes
+P01,com_app,A,B,1,2,3,2,1,3,4,2,24,4
+P02,com_app,A,B,2,2,3,2,2,3,4,2,31,5
+P03,com_app,A,B,1,2,2,2,1,3,2,2,17,3
+P04,com_app,B,A,2,3,3,3,2,3,3,3,28,4
+P05,com_app,B,A,1,2,4,2,1,2,4,2,15,3
+P06,com_app,B,A,2,2,3,2,2,2,3,1,22,4
+P07,sem_app,A,B,1,2,3,2,1,2,3,3,,
+P08,sem_app,A,B,2,3,3,2,2,3,3,2,,
+P09,sem_app,A,B,1,2,3,3,1,2,3,2,,
+P10,sem_app,B,A,2,2,3,2,2,2,4,2,,
+P11,sem_app,B,A,1,2,2,2,1,2,3,2,,
+P12,sem_app,B,A,2,3,4,2,2,3,4,2,,
