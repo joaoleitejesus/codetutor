@@ -101,3 +101,58 @@ Para ser claro sobre o que fiz e o que a IA fez, uso três níveis em cada etapa
 **O que eu faria diferente:** definir desde o início como os grupos da pesquisa seriam formados, escrever a seleção adaptativa de exercícios antes de montar as provas e anotar este diário ao longo do projeto, não no final.
 
 **Declaração:** assumo a responsabilidade pelo conteúdo entregue. O aplicativo não usa IA generativa em execução. Os assistentes de IA foram usados como apoio de estudo, depuração, revisão e redação, e em partes do código descritas acima.
+
+
+Participação de Diovani Vinicius Medeiros Barros
+
+Planejamento e organização inicial
+
+Utilizei a IA como apoio na organização dos conteúdos de APC que seriam contemplados no banco de exercícios do CodeTutor.
+
+Levantamento e organização dos assuntos da disciplina.
+
+Discussão sobre os níveis de dificuldade e os formatos das questões.
+
+Apoio na elaboração das primeiras questões do banco de exercícios.
+
+Estruturação de dicas e explicações para auxiliar os estudantes durante a resolução dos exercícios.
+
+Elaboração e revisão do banco de questões
+
+A IA foi utilizada como ferramenta de apoio à produção e revisão dos exercícios de Python destinados aos diferentes assuntos de APC.
+
+Sugestões de enunciados, alternativas, respostas esperadas, dicas e explicações.
+
+Revisão das questões para identificar possíveis erros de lógica, ambiguidades e problemas de dificuldade.
+
+Verificação da adequação dos exercícios aos conteúdos trabalhados na disciplina.
+
+Discussão sobre a progressão de dificuldade entre os níveis.
+
+Apoio na reformulação de questões para melhorar a clareza dos enunciados e a compreensão dos estudantes.
+
+As sugestões geradas pela IA foram analisadas e adaptadas conforme os objetivos pedagógicos do projeto. A seleção, revisão e aprovação final das questões ficaram sob minha responsabilidade.
+
+Organização, validação e documentação
+
+A IA também foi utilizada como apoio em atividades técnicas relacionadas à manutenção e organização do banco de questões.
+
+Orientações sobre a estrutura dos arquivos JSON e a organização dos exercícios por assunto.
+
+Apoio na identificação e correção de problemas de formatação e estrutura.
+
+Orientações sobre comandos Git, branches, commits e envio das alterações ao GitHub.
+
+Auxílio na interpretação dos resultados dos testes e na conferência dos arquivos atualizados.
+
+Apoio na compreensão do funcionamento do CodeTutor e na organização das informações para a documentação do projeto.
+
+As alterações foram realizadas e verificadas no ambiente de desenvolvimento, com execução dos testes e conferência dos arquivos antes do envio ao repositório.
+
+Considerações sobre o uso da IA
+
+A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento do banco de questões e dos materiais didáticos do CodeTutor, contribuindo para o planejamento, a elaboração e a revisão dos exercícios, além da resolução de dúvidas técnicas e da organização da documentação.
+
+As respostas geradas foram tratadas como sugestões e não foram incorporadas automaticamente. Foi necessário avaliar sua correção, clareza e adequação aos objetivos do projeto.
+
+As decisões finais sobre o conteúdo pedagógico, a revisão e aprovação dos exercícios e a execução das alterações no código e no repositório permaneceram sob minha responsabilidade.
