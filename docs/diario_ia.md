@@ -103,7 +103,7 @@ Para ser claro sobre o que fiz e o que a IA fez, uso três níveis em cada etapa
 **Declaração:** assumo a responsabilidade pelo conteúdo entregue. O aplicativo não usa IA generativa em execução. Os assistentes de IA foram usados como apoio de estudo, depuração, revisão e redação, e em partes do código descritas acima.
 
 
-Participação de Diovani Vinicius Medeiros Barros
+# Participação de Diovani Vinicius Medeiros Barros
 
 Planejamento e organização inicial
 
