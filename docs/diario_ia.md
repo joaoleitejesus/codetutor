@@ -1,6 +1,6 @@
 # Diário de uso de IA
 
-Projeto CodeTutor, APC, UnB. Autor deste diário: João Leite de Jesus.
+### Projeto CodeTutor, APC, UnB. Autor deste diário: João Leite de Jesus.
 
 Este diário descreve como usei assistentes de IA (principalmente o Claude e, no início, o GPT) durante o projeto. A parte do colega, Diovani Vinicius, que escreveu os exercícios, as dicas e as explicações, deve ser registrada por ele, caso tenha usado IA.
 
